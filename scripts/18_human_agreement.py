@@ -3,7 +3,7 @@
 First fill the `label` column of labels/test_labels_TODO.csv with one of:
     supported / partly supported / unsupported
 Judge only whether the passage backs the answer, not whether it is true. "Partly supported"
-counts as not supported. There is no fallback: without human labels the result is PENDING.
+counts as not supported. Every row needs a label.
 
 Run:  python scripts/18_human_agreement.py
 Writes results/human_agreement_test.json
@@ -23,7 +23,7 @@ labels = pd.read_csv(ROOT / "labels" / "test_labels_TODO.csv", encoding="utf-8-s
 labels["label"] = labels["label"].fillna("").str.strip().str.lower()
 bad = labels[~labels["label"].isin({"supported", "partly supported", "unsupported"})]
 if len(bad):
-    sys.exit(f"PENDING: {len(bad)} of {len(labels)} rows have no valid label (items {bad['item'].tolist()}).")
+    sys.exit(f"{len(bad)} of {len(labels)} rows have no valid label (items {bad['item'].tolist()}).")
 merged = labels.merge(pd.read_csv(ROOT / "labels" / "test_labels_key.csv"), on="item", validate="1:1")
 human, automatic = merged["label"] == "supported", merged["fully_supported"].astype(bool)
 report = {"answers": len(merged), "labels": merged["label"].value_counts().to_dict(),

@@ -24,6 +24,7 @@ from src.final_run import start
 cfg, quick, split, out = start()
 seed, wanted = cfg["seed"], 6 if quick else cfg["final"]["human_labels"]
 labels = out if quick else ROOT / "labels"
+labels.mkdir(exist_ok=True)
 passages = load_passages()
 text_by_id = dict(zip(passages["passage_id"], passages["text"]))
 answers = pd.read_json(out / "answers_test.jsonl", lines=True)

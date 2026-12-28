@@ -1,6 +1,6 @@
 # Development results
 
-How the settings were chosen. Everything on this page was measured on the **dev** split, so these scores are slightly optimistic. The final test results are in the [README](../README.md).
+How the settings were chosen. Everything on this page was measured on the **dev** split, so these scores are slightly optimistic. The final test results are in the [README](../README.md) and, in detail, in [results.md](results.md).
 
 ## Retrieval results (dev)
 
@@ -62,7 +62,7 @@ Same 90 dev questions for every system: 60 answerable and 30 unanswerable (S4: t
 | S4 | 0.617 | 0.279 | n/a | 0.117 | 0.717 |
 
 - **The generator is the weak link, not retrieval.** Even with the gold passage (S4), only 62% of answers contain a right answer, against 60% with retrieved passages (S3).
-- **S2 and S3 are too close to separate** on 60 questions. The test results in the README measure the difference with an interval.
+- **S2 and S3 are too close to separate** on 60 questions. The [test results](results.md) measure the difference with an interval.
 - **The generator knows almost none of the answers by itself** (S1: 1 of 60), so it is not just reciting SQuAD from memory.
 - **S0 contains the answer most often, but only because it copies long sentences.** Its token F1, which penalises extra words, is lower. It also never refuses.
 - **It answers most questions it should refuse:** S3 refuses 27% of unanswerable ones.
@@ -121,6 +121,6 @@ Refusals are never counted as faithful; otherwise a system that always refuses w
 | **0.5 (used)** | 6% | 2% | 12% |
 | 0.053 | 12% | 10% | 19% |
 
-The lower threshold wrongly accepts more answers in all three checks, so 0.5 was kept. This tests the scorer on artificial cases; it does not replace a check by a person.
+The lower threshold wrongly accepts more answers in all three checks, so 0.5 was kept. These are artificial cases, so they do not show how accurate the scorer is on real answers.
 
 Source: `results/faithfulness_dev_*.csv`, `results/scorer_check_dev.csv`.
