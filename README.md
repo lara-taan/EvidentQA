@@ -6,7 +6,7 @@ Question answering over a document collection, with every answer checked against
 
 **Main findings (test set)**
 
-- **Combining methods improves retrieval.** The reranked hybrid (R4) puts the right passage first for 90% of questions, against 82% for BM25. Dense search alone is worse than BM25.
+- **Combining methods improves retrieval.** The reranked hybrid (R4) puts the right passage first for 90.2% of questions, against 81.5% for BM25. Dense search alone is worse than BM25.
 - **Better retrieval did not measurably improve the answers.** The small generator is the limit: given the right passage, it still gives a right answer only 63% of the time.
 - **Refusing is the weakest point.** The full system (S3) answers more than half of the questions it should refuse.
 
