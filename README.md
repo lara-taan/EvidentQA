@@ -14,6 +14,8 @@ A basic RAG chatbot retrieves text, generates an answer, and leaves the user to 
 - **It can refuse.** The generator is told to abstain when the passage does not contain the answer, and refusals are measured separately.
 - **It is measured stage by stage.** Five retrievers and five end-to-end systems are compared on held-out articles, to show *where* the pipeline fails.
 
+**[Try it online](https://evident-question-answering.streamlit.app/)** (saved results) · **[Run the full demo](#installation-and-usage)**
+
 **Contents:** [Key results](#key-results) · [Features](#key-features) · [Architecture](#system-architecture) · [Demo](#demo) · [Tech stack](#technology-stack) · [Method](#dataset-and-methodology) · [Results](#experimental-results) · [Limitations](#error-analysis-and-limitations) · [Setup](#installation-and-usage)
 
 ## Key results
@@ -61,9 +63,11 @@ flowchart TD
 
 ## Demo
 
-The Streamlit app shows the answer, its evidence, the retrieval scores and the faithfulness check, and lets you switch between all five retrievers.
+The full Streamlit app shows the answer, its evidence, the retrieval scores and the faithfulness check, and lets you switch between all five retrievers.
 
-**Try it:** [run the Streamlit app on your computer](#installation-and-usage).
+**[Try it online](https://evident-question-answering.streamlit.app/)** (saved results): browse the 200 test questions with their answers, evidence and faithfulness scores. It runs no model, and may take a moment to wake up.
+
+**Full demo:** to ask your own questions or upload documents, [run the app on your computer](#installation-and-usage).
 
 ### An unsupported answer is flagged
 
