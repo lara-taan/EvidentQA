@@ -1,0 +1,15 @@
+system,correct,fully_supported,answers
+S0,False,True,18
+S0,True,True,42
+S2,False,False,4
+S2,False,True,12
+S2,True,False,4
+S2,True,True,30
+S3,False,False,4
+S3,False,True,12
+S3,True,False,3
+S3,True,True,33
+S4,False,False,5
+S4,False,True,11
+S4,True,False,3
+S4,True,True,34

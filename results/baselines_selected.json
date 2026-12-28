@@ -1,0 +1,11 @@
+{
+  "chosen_by": "MRR@10 on dev",
+  "R0": {
+    "tokenization": "lowercase"
+  },
+  "R1": {
+    "tokenization": "lowercase_stop_stem",
+    "k1": 0.9,
+    "b": 0.9
+  }
+}

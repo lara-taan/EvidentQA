@@ -1,0 +1,6 @@
+prompt,passages,answerable,unanswerable,has_gold,token_f1,abstention_precision,abstention_recall,abstention_f1,wrong_refusal_rate,balanced_score,valid_citation_rate,wordless_rate,median_seconds
+rules,3,60,30,0.4833,0.2489,0.0,0.0,0.0,0.0667,0.2417,0.0,0.0111,7.47
+examples,3,60,30,0.2833,0.1649,0.4865,0.6,0.5373,0.3167,0.4417,0.4717,0.0333,9.435
+examples,1,60,30,0.6,0.277,0.5,0.2667,0.3478,0.1333,0.4333,0.5811,0.0,6.285
+examples,5,60,30,0.3167,0.1436,0.44,0.3667,0.4,0.2333,0.3417,0.4615,0.0444,12.685
+rules,1,60,30,0.6333,0.2813,0.625,0.1667,0.2632,0.05,0.4,0.0,0.0,4.015

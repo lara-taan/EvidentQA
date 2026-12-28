@@ -1,0 +1,24 @@
+{
+  "frozen_at": "2026-12-27T21:44:12",
+  "note": "2026-12-28: a comment in config.yaml was reworded after the test run, so its fingerprint was updated. No setting changed.",
+  "files": {
+    "config.yaml": "0eeb2132ba88aa6cd02bf778875d01ad29a753fd949b0c09c337885f4c26512c",
+    "results/baselines_selected.json": "1ed8aeab0a374b9d0cf91926a5d088047cedf35dc1a94007148c1abd1338a303",
+    "results/generation_selected.json": "e058ad90b9feaf53063cd85fbe04a484eca7c47986af84974b6c108e960187ce",
+    "results/neural_selected.json": "fc31842237f7357be11d0b3b6e28b9ef3fc6eed4c1d27355657f9d3d8e9068b6",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/answering.py": "dc0d3be4c579335b35d508e3630cb8c56648f4b1501e6c75d9d58fe123ed950f",
+    "src/chunking.py": "f4fd51b24215a132b1c1a9394e66acaeef865e80d2dc210049b3083f20c7fa37",
+    "src/config.py": "14cfa56e55707ab3e6d776d01bb0f0056135dbba8e5dbdf4d20bc8f9312849ce",
+    "src/data.py": "471d59a2ade0402ab0790832d44c07f065a44b9d3861d0876749f20bbb987090",
+    "src/evaluation.py": "3846a63d0f54d8a6e531d8029e9770d6151076a1288bfa318056bcf906517dab",
+    "src/faithfulness.py": "bf250bce676902cd777d9a31103b43f924d8b6fccc5404e6f16c8006236e713f",
+    "src/final_run.py": "71d74d1247ede67621bdc3aae3b5bfbd7b88dc51b3fbe67c34ab514c7961bc80",
+    "src/generation.py": "fa5cf0859b46aaf70d50f2576568251cca306ec1e19c78c48dee94938a8da901",
+    "src/metrics.py": "a330dece75f21211cbaab1e9cac6b25b241277a980a5068a8a6208702ffa11d5",
+    "src/neural.py": "7e027e0158379c8e5c21401836d4d18697790490631af3e7cb54fd518d06c204",
+    "src/prompts.py": "21c7014c3dd711fac6d91b9402fbc2d9a27639a4bac3a1163edbb7e36b540b46",
+    "src/retrieval.py": "87fac13b804818e8dac4b846a3480d0d6690c7288a395c55f223a916d563b9b1",
+    "src/systems.py": "fee5f2499d65f9ca72492913224418c0e985b071d9786e0b5dc621290bf48114"
+  }
+}

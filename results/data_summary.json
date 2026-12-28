@@ -1,0 +1,78 @@
+{
+  "dataset": {
+    "hf_id": "rajpurkar/squad_v2",
+    "revision": "3ffb306f725f7d2ce8394bc1873b24868140c412",
+    "file": "squad_v2/validation-00000-of-00001.parquet",
+    "dev_article_fraction": 0.35
+  },
+  "seed": 42,
+  "raw_questions": 11873,
+  "unique_passages": 1204,
+  "cleaning": {
+    "repeated_questions_merged": 7,
+    "conflicting_label_questions_dropped": 14,
+    "dev_questions_dropped_repeated_in_test": 1
+  },
+  "questions_after_cleaning": 11851,
+  "splits": {
+    "dev": {
+      "articles": 12,
+      "passages": 433,
+      "questions": 4219,
+      "answerable": 1985,
+      "unanswerable": 2234,
+      "article_titles": [
+        "Construction",
+        "Force",
+        "French_and_Indian_War",
+        "Geology",
+        "Huguenot",
+        "Imperialism",
+        "Normans",
+        "Packet_switching",
+        "Prime_number",
+        "Rhine",
+        "Southern_California",
+        "University_of_Chicago"
+      ]
+    },
+    "test": {
+      "articles": 23,
+      "passages": 771,
+      "questions": 7632,
+      "answerable": 3929,
+      "unanswerable": 3703,
+      "article_titles": [
+        "1973_oil_crisis",
+        "Amazon_rainforest",
+        "Black_Death",
+        "Civil_disobedience",
+        "Computational_complexity_theory",
+        "Ctenophora",
+        "Economic_inequality",
+        "European_Union_law",
+        "Fresno,_California",
+        "Harvard_University",
+        "Immune_system",
+        "Intergovernmental_Panel_on_Climate_Change",
+        "Islamism",
+        "Jacksonville,_Florida",
+        "Oxygen",
+        "Pharmacy",
+        "Private_school",
+        "Scottish_Parliament",
+        "Sky_(United_Kingdom)",
+        "Steam_engine",
+        "Victoria_(Australia)",
+        "Warsaw",
+        "Yuan_dynasty"
+      ]
+    }
+  },
+  "leakage_checks": {
+    "shared_articles": 0,
+    "shared_passages": 0,
+    "shared_questions": 0,
+    "highest_dev_test_passage_similarity": 0.613
+  }
+}

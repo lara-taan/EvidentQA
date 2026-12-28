@@ -1,0 +1,5 @@
+system,answers_scored,refusals_not_scored,mean_faithfulness,fully_supported
+S0,90,0,1.0,1.0
+S2,69,21,0.7826,0.7681
+S3,74,16,0.7973,0.7838
+S4,53,7,0.8585,0.8491

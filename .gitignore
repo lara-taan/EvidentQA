@@ -1,0 +1,6 @@
+# Local environment and generated files (rebuilt by the scripts)
+/.venv/
+/data/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

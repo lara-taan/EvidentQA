@@ -1,0 +1,6 @@
+system,answerable,unanswerable,has_gold,token_f1,abstention_precision,abstention_recall,abstention_f1,wrong_refusal_rate,balanced_score,valid_citation_rate,wordless_rate,median_seconds,answers_scored,mean_faithfulness,fully_supported
+S0,150,50,0.6733,0.1744,,0.0,0.0,0.0,0.3367,1.0,0.0,0.0,200.0,1.0,1.0
+S1,150,50,0.0533,0.0709,0.3333,0.12,0.1765,0.08,0.0867,0.0,0.0,2.82,,,
+S2,150,50,0.56,0.2552,0.4737,0.54,0.5047,0.2,0.55,0.4545,0.0,7.175,143.0,0.8042,0.8042
+S3,150,50,0.5733,0.2668,0.44,0.44,0.44,0.1867,0.5067,0.46,0.0,7.175,150.0,0.8089,0.8067
+S4,150,0,0.6333,0.2876,0.0,,,0.1733,,0.4435,0.0,7.505,124.0,0.8978,0.8952

@@ -1,0 +1,5 @@
+kind,failures
+"answerable, gold passage not shown",16
+"answerable, gold shown, refused",21
+"answerable, gold shown, wrong answer",27
+"unanswerable, but answered",28

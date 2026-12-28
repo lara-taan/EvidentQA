@@ -1,0 +1,45 @@
+{
+  "passage_tokens": {
+    "min": 32,
+    "median": 147.0,
+    "mean": 165.5,
+    "p95": 288.7,
+    "max": 791
+  },
+  "passages_over_limit": {
+    "limit": 256,
+    "count": 107,
+    "percent": 8.9
+  },
+  "dev_question_tokens": {
+    "min": 6,
+    "median": 13.0,
+    "mean": 13.9,
+    "p95": 21.0,
+    "max": 36
+  },
+  "dev_answer_words": {
+    "min": 1,
+    "median": 2.0,
+    "mean": 3.5,
+    "p95": 12.0,
+    "max": 26
+  },
+  "dev_question_word_overlap": {
+    "questions": 1985,
+    "gold_passage_mean": 0.619,
+    "random_same_article_passage_mean": 0.164
+  },
+  "example_dev_questions": {
+    "answerable": [
+      "Funding limitations allowed CSNET to be what",
+      "What future Revolutionary key figures participated in this attack?",
+      "the Great Internet Mersenne Prime Search, what was the prize for finding a prime with at least 10 million digits?"
+    ],
+    "unanswerable": [
+      "What are some conditions that make the availability of skilled tradespeople vary?",
+      "In which French city was about 2,000 Huguenots killed?",
+      "What fortified this concept?"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+[browser]
+gatherUsageStats = false      # send no usage data to Streamlit
+
+[server]
+maxUploadSize = 20            # MB per file

@@ -1,0 +1,13 @@
+{
+  "chosen_by": "MRR@10 on dev",
+  "R3": {
+    "chunk_256": {
+      "constant": 2,
+      "depth": 100
+    },
+    "chunk_128": {
+      "constant": 1,
+      "depth": 100
+    }
+  }
+}

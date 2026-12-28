@@ -1,0 +1,4 @@
+candidates,MRR@10,gold_among_candidates
+5,0.9024,0.9417
+10,0.9227,0.9767
+20,0.9263,0.99

@@ -1,0 +1,6 @@
+{
+  "chosen_by": "balanced_score on dev, near-ties to fewest passages",
+  "generator": "small",
+  "prompt": "examples",
+  "passages": 1
+}

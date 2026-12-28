@@ -1,0 +1,601 @@
+question_id,title,question,gold_passage_id,R0_rank,R1_rank,R2_rank,R3_rank,R4_rank,R2-128_rank,R3-128_rank,R4-128_rank,word_overlap
+5726462b708984140094c119,Packet_switching,Funding limitations allowed CSNET to be what,p0469,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5733f5f24776f419006615c4,French_and_Indian_War,What future Revolutionary key figures participated in this attack?,p1140,2.0,1.0,inf,2.0,1.0,inf,1.0,1.0,0.571
+572982e66aef051400154f94,Prime_number,"the Great Internet Mersenne Prime Search, what was the prize for finding a prime with at least 10 million digits?",p0886,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57299021af94a219006aa50b,Prime_number,When did Landau propose his four conjectural problems?,p0891,8.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572864542ca10214002da2e1,University_of_Chicago,What player first won the Heisman Trophy for the university?,p0738,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+56de40da4396321400ee2709,Normans,What were Isaac's chains made out of?,p0027,2.0,2.0,inf,3.0,1.0,inf,3.0,1.0,0.286
+5710f2e2a58dae1900cd6b74,Huguenot,Which Irish cities had large Huguenot enclaves?,p0204,4.0,1.0,2.0,1.0,2.0,1.0,1.0,2.0,0.429
+57286010ff5b5019007da1cd,University_of_Chicago,When was REM sleep discovered?,p0735,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572864542ca10214002da2de,University_of_Chicago,The Maroons are apart of what association?,p0738,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.5
+5733e5a14776f4190066145c,French_and_Indian_War,Who was given land by British goovernment for development of Ohio Country?,p1129,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+572f6c85947a6a140053c943,Rhine,What rive joins the Rhine in Duisburg?,p0917,1.0,1.0,3.0,2.0,1.0,2.0,1.0,1.0,0.6
+57376df3c3c5551400e51ed8,Force,What is generated between a surface and an object that is being pushed?,p1174,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+571097baa58dae1900cd6a98,Huguenot,What Revolutionary War midnight rider was a Huguenot descendant?,p0195,9.0,7.0,4.0,5.0,2.0,1.0,2.0,2.0,0.286
+57284456ff5b5019007da05c,University_of_Chicago,Who was the university's 5th president?,p0721,1.0,3.0,1.0,2.0,1.0,1.0,1.0,1.0,0.6
+5727502f708984140094dc0b,Construction,Cost overruns with government projects have occurred when the contractor did what?,p0585,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+573062662461fd1900a9cdf8,Imperialism,colonial rule would be considered what type of imperialism?,p1027,2.0,3.0,1.0,1.0,1.0,2.0,2.0,1.0,0.429
+5733d5704776f4190066130f,French_and_Indian_War,Where were French North Americans settled?,p1121,inf,inf,3.0,8.0,9.0,4.0,12.0,9.0,0.167
+572985011d04691400779503,Prime_number,For what size natural number does Bertrand's postulate hold?,p0887,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+56de3d594396321400ee26cb,Normans,Who was Ralph in charge of being at war with?,p0021,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+572fe41e04bcaa1900d76e4c,Rhine,How long is the section that turns north?,p0907,3.0,1.0,4.0,1.0,1.0,6.0,1.0,1.0,0.8
+57379829c3c5551400e51f41,Force,At what temperature do weak and electromagnetic forces appear the same?,p1193,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572ff7ab04bcaa1900d76f55,Rhine,What is the translation of Oude Maas?,p0924,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5733e5a14776f4190066145d,French_and_Indian_War,Who explored Ohio territory in 1750?,p1129,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57299c2c6aef051400155020,Prime_number,"What is the name of an algebraic structure in which addition, subtraction and multiplication are defined?",p0898,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.778
+570607f575f01819005e78b8,Southern_California,"Other than San Bernardino, which other developed southern Californian city is not in close proximity to the coast?",p0110,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.75
+5733fc6ed058e614000b6712,French_and_Indian_War,What plans of the British did this attach on Oneida Carry set back?,p1146,1.0,1.0,8.0,1.0,1.0,6.0,1.0,1.0,0.556
+573749741c45671900574461,Force,What was the basis mentioned for the develpment of the general theory of relativity?,p1166,4.0,3.0,inf,6.0,4.0,18.0,5.0,5.0,0.571
+5705eb3375f01819005e7768,Southern_California,"Other than Universal and Warner Brothers, what other company runs a major record company?",p0093,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.7
+57283c464b864d19001647cb,University_of_Chicago,How many academic research divisions does the University of Chicago have?,p0716,2.0,2.0,3.0,3.0,2.0,4.0,3.0,2.0,0.556
+572f6ec7a23a5019007fc623,Rhine,What is the famous rock near Sanke Goarshausen?,p0918,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57376828c3c5551400e51ebd,Force,How do you determine the acceleration of a rope when two people are pulling it?,p1171,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5710f4b8b654c5140001fa45,Huguenot,Which noble helped establish the Huguenot settlement in Saarland?,p0205,1.0,1.0,3.0,1.0,1.0,3.0,1.0,1.0,0.571
+5710eb6fb654c5140001fa1b,Huguenot,What European event caused the Huguenots to abandon Charlesfort?,p0200,6.0,1.0,inf,1.0,1.0,14.0,1.0,1.0,0.571
+573093598ab72b1400f9c5af,Imperialism,What is Cultural Imperialism often referred to as?,p1039,7.0,5.0,1.0,2.0,1.0,1.0,2.0,1.0,0.4
+57060eaf75f01819005e7910,Southern_California,Which county is developing its business center?,p0116,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5733f7b9d058e614000b66a9,French_and_Indian_War,Whose activities were the French able to gain knowledge of?,p1141,13.0,9.0,inf,20.0,1.0,inf,18.0,1.0,0.429
+572855973acd2414000df928,University_of_Chicago,What does the Urban Education Institute help run?,p0732,6.0,1.0,1.0,1.0,1.0,3.0,1.0,1.0,0.571
+57309564069b5314008321a9,Imperialism,Who was made rich and prosperous prior to World War 1,p1041,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.625
+572683f95951b619008f7525,Geology,Fielding H. Garrison believes that the science of geology can be traced to where?,p0517,1.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.778
+573403394776f419006616de,French_and_Indian_War,How many troops were defeated for British in BAttle of Carillon?,p1152,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+571077ecb654c5140001f90b,Huguenot,Who was the first Huguenot to arrive at the Cape of Good Hope?,p0177,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+57300761947a6a140053cf9d,Rhine,Who first wrote about the Rhine's discovery and border?,p0939,inf,inf,1.0,3.0,2.0,1.0,2.0,2.0,0.25
+5730909d8ab72b1400f9c58e,Imperialism,Who besides the british colonized Africa?,p1037,3.0,5.0,6.0,6.0,5.0,6.0,5.0,5.0,0.4
+5705e26d75f01819005e76d7,Southern_California,"What are the ties that best described what the ""eight counties"" are based on?",p0087,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+57284142ff5b5019007da00a,University_of_Chicago,Who donated property to the University of Chicago?,p0719,inf,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57109180a58dae1900cd6a40,Huguenot,What Irish cities had Huguenot mayors in the 1600s and 1700s?,p0189,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.375
+5705e4fe75f01819005e7704,Southern_California,What is the name of the water body that is found to the east?,p0090,16.0,inf,4.0,9.0,1.0,4.0,8.0,1.0,0.167
+5733f7b9d058e614000b66aa,French_and_Indian_War,What difficulties was Shirly having?,p1141,5.0,12.0,16.0,11.0,2.0,6.0,7.0,2.0,0.25
+57300761947a6a140053cf9b,Rhine,The Rhine first formed a boundary between Gaul and what else?,p0939,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57286ab72ca10214002da31e,University_of_Chicago,Who is the founder of modern community organizing?,p0744,1.0,1.0,1.0,1.0,1.0,3.0,1.0,1.0,0.8
+572f57c704bcaa1900d76871,Rhine,What is the animal that the Rhine's islands are named after?,p0908,12.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+57111380a58dae1900cd6bd9,Huguenot,What leader of the Swiss reformation was a student of Lefevre?,p0208,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5728501aff5b5019007da166,University_of_Chicago,Who runs the University of Chicago?,p0728,18.0,inf,3.0,7.0,1.0,1.0,2.0,1.0,0.5
+5730a40f396df91900096235,Imperialism,When was the British East India Company established?,p1048,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+572f60f4947a6a140053c8ed,Rhine,How long is the Upper Rhine Plain?,p0913,1.0,1.0,6.0,1.0,1.0,6.0,1.0,1.0,0.8
+57300c67947a6a140053cff1,Rhine,Who stated a change of the length of the Rhine?,p0947,4.0,1.0,2.0,2.0,1.0,2.0,2.0,1.0,0.6
+572861cc4b864d1900164961,University_of_Chicago,When did the university start having a bachelor's degree program in theater & performance studies?,p0736,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57107a3ea58dae1900cd69df,Huguenot,Where in South Carolina did Huguenot nobility settle?,p0179,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+572f57c704bcaa1900d7686d,Rhine,The Rhine forms an inland delta into which lake?,p0908,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57300888b2c2fd1400568779,Rhine,What does Colonia Agrippina's original name translate into?,p0941,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.25
+57266193dd62a815002e832b,Geology,"In the layered model of the Earth, the outermost layer is what?",p0499,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+573081c2069b531400832135,Imperialism,"Who suggested that imperialism was the ""highest"" form of capitalism?",p1029,2.0,1.0,2.0,1.0,5.0,2.0,1.0,5.0,0.833
+5706111a52bb89140068984e,Southern_California,How many lines run out of Downtown Los Angeles?,p0119,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57273e50dd62a815002e9a03,Construction,What compiles and reports on data about the size of design and construction companies?,p0576,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.889
+57107a3ea58dae1900cd69e0,Huguenot,When did the Huguenots secure the right to own land in the Baronies?,p0179,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+57060eaf75f01819005e7912,Southern_California,Jamboree Business Parks belongs to which business center?,p0116,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.667
+56de40da4396321400ee2708,Normans,Who was Guy's Rival?,p0027,1.0,1.0,4.0,1.0,1.0,15.0,1.0,1.0,0.75
+572855973acd2414000df929,University_of_Chicago,Where is the Hyde Park Day School located?,p0732,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+573083dc2461fd1900a9ce6f,Imperialism,Colonialism as a policy is caused by financial and what other reasons?,p1030,1.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.571
+572686ac5951b619008f75ad,Geology,What was the memoir entitled which was submitted to the American Philosophical Society?,p0519,1.0,1.0,inf,3.0,1.0,1.0,1.0,1.0,0.75
+57308cf88ab72b1400f9c577,Imperialism,According to Ellen Churchill Semple what type of climate was necessary for humans to become fully human?,p1034,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.636
+572ff7ab04bcaa1900d76f54,Rhine,What is the English translation of Het Scheur?,p0924,5.0,2.0,6.0,2.0,2.0,2.0,2.0,2.0,0.4
+572663a9f1498d1400e8ddf5,Geology,What is the name of the latest epoch?,p0500,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572f6c85947a6a140053c941,Rhine,Where are a bulk of factories concentrated along the Rhine?,p0917,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5730a951069b531400832215,Imperialism,How did france differ from Britain in managing its colonies?,p1050,10.0,3.0,9.0,3.0,1.0,11.0,5.0,1.0,0.556
+572686ac5951b619008f75a9,Geology,Who produced the first geological map of the U.S.?,p0519,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+57378c9b1c456719005744a7,Force,What is the law named that defines a charge moving through a magnetic field?,p1188,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57265f605951b619008f70dd,Geology,"What type of fault boundary is defined by having widespread powerful earthquakes, as in the state of California?",p0498,6.0,1.0,3.0,2.0,2.0,2.0,2.0,2.0,0.455
+571093aba58dae1900cd6a5f,Huguenot,The edict protected Catholics by discouraging what?,p0191,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5730bb522461fd1900a9d013,Imperialism,How many Africans were brought into the United States during the slave trade?,p1062,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5730b8ca8ab72b1400f9c707,Imperialism,What was the premise of Woodrow Wilson's inquiry?,p1061,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5726385e271a42140099d799,Packet_switching,What is included with each packet label,p0455,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.8
+57379829c3c5551400e51f40,Force,How many times less is the strenght of the weak field compared to the strong?,p1193,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+573060b48ab72b1400f9c4c9,Imperialism,"The term imperialism has been applied to western countries, and which eastern county?",p1026,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+571077ecb654c5140001f90c,Huguenot,What trading company helped settle Huguenots near the Cape?,p0177,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+572973f76aef051400154f0c,Prime_number,What name is given to any prime number larger than 2?,p0877,1.0,1.0,11.0,2.0,1.0,1.0,1.0,1.0,0.778
+573009a004bcaa1900d77051,Rhine,"The Rhine flowed through Swabia, Franconia and what other location in the 10th Century?",p0943,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.7
+5730ab63396df91900096263,Imperialism,What was the only region in Europe not conquered by the Germanic tribes?,p1052,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+57300bf504bcaa1900d7708a,Rhine,What bridge did the Germans fail to demolish?,p0946,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57284b904b864d19001648e3,University_of_Chicago,How many quadrangles does the Main Quadrangles have?,p0725,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+5726472bdd62a815002e8043,Packet_switching,Who did internet2 partner with,p0470,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.25
+57111992b654c5140001fb45,Huguenot,What is the present-day location of this church?,p0214,inf,inf,inf,inf,inf,8.0,12.0,1.0,0.4
+5737aafd1c456719005744fe,Force,What seldom used term of a unit of force equal to 1000 pound s of force?,p1203,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5730b541396df919000962c3,Imperialism,When did Great Britain lose its colonies in North America?,p1058,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57266c015951b619008f723b,Geology,"When dating rocks, what is the absolute isotopic date applied to?",p0504,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+571090abb654c5140001f998,Huguenot,What other English towns were sites of Huguenot settlement?,p0188,inf,5.0,13.0,8.0,5.0,inf,10.0,5.0,0.5
+5730876a396df9190009617a,Imperialism,what is the most controversial aspect of imperialism?,p1032,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5710f4b8b654c5140001fa46,Huguenot,Which Count did the Prince strike an arrangement with?,p0205,1.0,1.0,2.0,1.0,1.0,4.0,1.0,1.0,0.667
+57299c2c6aef051400155022,Prime_number,What is another general concept that applies to elements of commutative rings?,p0898,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572fe393947a6a140053cdbb,Rhine,When was the measurement of the Rhine introduced?,p0906,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572ffa79a23a5019007fcbec,Rhine,Microplates squeezing and rotating created the features of what?,p0928,1.0,1.0,7.0,1.0,1.0,1.0,1.0,1.0,0.667
+572648d1708984140094c15d,Packet_switching,what does vBNS stand for,p0472,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.25
+572ff12e04bcaa1900d76f03,Rhine,What is the section of the Rhine Gorge recognized by UNESCO called?,p0916,1.0,1.0,1.0,1.0,2.0,1.0,1.0,2.0,0.429
+572ff890a23a5019007fcbd0,Rhine,When was the construction that changed the Rhine's Delta?,p0926,2.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.833
+572744aff1498d1400e8f58b,Construction,Working versions of 3D-printing building technology are already printing how much building material per hour?,p0580,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5706139252bb891400689868,Southern_California,How many campuses does the California State University have?,p0121,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5733e8ae4776f419006614a6,French_and_Indian_War,What Governor in charge of New France died in 1752?,p1131,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+5733f5f24776f419006615c1,French_and_Indian_War,Who went to Fort Dusquesne in June 1755?,p1140,6.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57263c78ec44d21400f3dc7c,Packet_switching,2 differences betwen X.25 and ARPNET CITA technologies,p0458,3.0,1.0,3.0,1.0,1.0,5.0,1.0,1.0,0.5
+572753335951b619008f8856,Construction,Any subcontractor has a direct contractual relationship with who?,p0589,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+5737aafd1c456719005744fb,Force,What is the metric term less used than the Newton?,p1203,1.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.714
+5710eca0a58dae1900cd6b3c,Huguenot,What town was actually granted to the Huguenots on arrival?,p0201,4.0,1.0,1.0,1.0,2.0,3.0,2.0,2.0,0.833
+57376828c3c5551400e51eba,Force,What physical quantities do not have direction?,p1171,1.0,1.0,8.0,1.0,1.0,1.0,1.0,1.0,1.0
+5737898f1c45671900574496,Force,What planet did astrophysisist predict to explain the problems with Mercury?,p1186,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+572995d46aef051400154fe9,Prime_number,"According to Fermat's theorem, what period does 1/p always have assuming p is prime that is not 2 or 5?",p0894,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57284456ff5b5019007da060,University_of_Chicago,What was the name given to the undergraduate college's liberal-arts curriculum?,p0721,6.0,1.0,8.0,2.0,1.0,5.0,2.0,1.0,0.667
+56de3f784396321400ee26fa,Normans,What ruined Richard's plans to reach Acre?,p0026,2.0,1.0,4.0,2.0,1.0,2.0,1.0,1.0,0.571
+572ffd75b2c2fd14005686e7,Rhine,Which direction did the Rhine flow during the last cold phase?,p0932,2.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.667
+5733f8dc4776f419006615f9,French_and_Indian_War,Who won the battle of Lake George?,p1142,6.0,2.0,1.0,1.0,2.0,1.0,1.0,2.0,0.6
+571095a8a58dae1900cd6a76,Huguenot,What were the first two destinations of Huguenot emigres?,p0193,inf,inf,5.0,10.0,4.0,3.0,5.0,4.0,0.286
+57060f3e75f01819005e7923,Southern_California,"Other than its main central business district, where are the majority of San Diego's business districts located?",p0117,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.462
+5706139252bb891400689866,Southern_California,What kind of university is the California Institute of Technology?,p0121,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572978f91d046914007794d6,Prime_number,Who demonstrated how to create a perfect number from a Mersenne prime?,p0880,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.667
+56de15104396321400ee25b8,Normans,Who was Robert's son?,p0012,3.0,1.0,16.0,2.0,1.0,inf,3.0,1.0,0.75
+57106644b654c5140001f8e9,Huguenot,Jean De Rely's illustrated French-language scriptures were first published in what city?,p0175,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.462
+57377aac1c4567190057447d,Force,What notion keeps it's meaning through both Netonian and Schrodinger physics equations?,p1178,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.455
+5737477bc3c5551400e51ea3,Force,What doesn't change from being at rest to movement at a constant velocity?,p1165,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+57266193dd62a815002e832d,Geology,In the layered model of the Earth there are seismic discontinuities in which layer?,p0499,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5733dab4d058e614000b640b,French_and_Indian_War,What was normal British defense?,p1125,20.0,inf,1.0,3.0,1.0,1.0,2.0,1.0,0.25
+57284618ff5b5019007da0ac,University_of_Chicago,What did the early entrant program do for potential students?,p0722,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5706094b52bb8914006897df,Southern_California,Southern California is most famous for tourism and what notably named district?,p0111,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.444
+572629c6271a42140099d6a3,Packet_switching,What did Donald Davies Develop,p0454,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+57111713a58dae1900cd6c04,Huguenot,What was the name of du Pont's gunpowder operation?,p0212,1.0,1.0,12.0,1.0,1.0,15.0,1.0,1.0,0.571
+572ff07304bcaa1900d76ef5,Rhine,The Rhine is the longest river in what country?,p0915,8.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.6
+572ff35f947a6a140053ce6a,Rhine,Where is the famous rock the Rhine flows around?,p0918,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.833
+5705e99452bb891400689689,Southern_California,What country are all the counties in?,p0092,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5737a0acc3c5551400e51f49,Force,In what kind of fluid are pressure differences caused by direction of forces over gradients?,p1196,2.0,1.0,1.0,1.0,2.0,1.0,1.0,2.0,0.6
+5730069004bcaa1900d7702e,Rhine,What do the Waal and the Nederrijn-Lek discharge throguh?,p0938,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+572fff45947a6a140053cf2a,Rhine,What is the term for wind-blown dust in a tundra?,p0933,1.0,1.0,2.0,2.0,1.0,1.0,1.0,1.0,0.667
+57376df3c3c5551400e51ed7,Force,What can keep an object from moving when it is being pushed on a surface?,p1174,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5705eccb52bb8914006896b9,Southern_California,Other than the desert city why do many locals and tourists frequent southern California?,p0095,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5729a03f1d04691400779593,Prime_number,What are the points of algebro-geometric objects?,p0901,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572fe4a304bcaa1900d76e58,Rhine,What did the Rhine branch off to form in Austria?,p0908,inf,5.0,16.0,11.0,1.0,16.0,8.0,1.0,0.429
+572f64ccb2c2fd14005680b7,Rhine,Which century was there a program to straighten the Rhine?,p0914,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+572ff890a23a5019007fcbce,Rhine,What do closed rivers serve as after they close?,p0926,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57286bf84b864d19001649d3,University_of_Chicago,What is the name of the Pulitzer Prize novelist who was also a university alumni?,p0745,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+5728659f4b864d190016498c,University_of_Chicago,What club won 118 tournaments and 15 national championships?,p0739,1.0,1.0,7.0,3.0,1.0,1.0,1.0,1.0,0.875
+5705e3f252bb89140068966d,Southern_California,Which of the three heavily populated areas has the least number of inhabitants?,p0089,2.0,1.0,4.0,1.0,1.0,1.0,1.0,1.0,0.556
+572fec30947a6a140053cdf6,Rhine,What is the legal boundary behind the High and Upper Rind?,p0913,1.0,1.0,4.0,1.0,1.0,10.0,1.0,1.0,0.571
+573085ea8ab72b1400f9c54f,Imperialism,what do conquering people pass down to native populations?,p1031,1.0,1.0,1.0,1.0,2.0,2.0,1.0,2.0,0.375
+57379ed81c456719005744d8,Force,What is the final effect of adding more and more idea strings to a load?,p1195,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.375
+5706094b52bb8914006897de,Southern_California,What resource is the economy of southern California depedent on?,p0111,7.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57296f293f37b319004783a3,Prime_number,What is the name of the property that designates a number as being prime or not?,p0874,13.0,1.0,5.0,1.0,1.0,5.0,1.0,1.0,0.571
+573085ea8ab72b1400f9c54d,Imperialism,Colonialism often means a country doing what?,p1031,2.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5726472bdd62a815002e8044,Packet_switching,What was the first internet2 network named,p0470,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+573099ee8ab72b1400f9c5df,Imperialism,What weapons were the Zulus using during the Anglo-Zulu War of 1879?,p1043,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9
+572ff5fcb2c2fd140056865b,Rhine,What part of the Rhine flows west at Katwijk?,p0922,2.0,1.0,3.0,2.0,1.0,2.0,1.0,1.0,0.667
+57105da9a58dae1900cd699e,Huguenot,Where was France's Huguenot population largely centered?,p0173,inf,20.0,4.0,7.0,1.0,5.0,8.0,1.0,0.286
+573093598ab72b1400f9c5b2,Imperialism,How do regimes fight against cultural imperialism?,p1039,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+572ff7ab04bcaa1900d76f53,Rhine,What is the largest main branch of the Rhine?,p0924,18.0,1.0,15.0,2.0,1.0,inf,2.0,1.0,0.8
+572f6c85947a6a140053c942,Rhine,What is Europe's largest inland port?,p0917,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5737432bc3c5551400e51e9b,Force,Who proposed that innate intertial is the natural state of objects?,p1164,2.0,1.0,7.0,2.0,1.0,1.0,1.0,1.0,0.714
+570614ff52bb89140068988d,Southern_California,Which conference do the teams in southern California play in?,p0124,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+5730a0778ab72b1400f9c60d,Imperialism,"Europe first colonized the Americas, then Asia, but what continent was third?",p1046,2.0,2.0,10.0,4.0,1.0,12.0,3.0,1.0,0.375
+572643de5951261400b5195c,Packet_switching,WHat did foreign clones of DATAPAC allow for,p0466,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572669a9dd62a815002e8419,Geology,The presence or absence of what can be used to determine the relative age of the formations in which they are found?,p0503,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.727
+57268882f1498d1400e8e306,Geology,First published by Sir Charles Lyell in 1830 this book was called what?,p0520,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.778
+5737a4511c456719005744e1,Force,To calculate instant angular acceleration of a rigid body what would you use?,p1198,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572665ff708984140094c4c4,Geology,"When rock formations are found on top of a fault that have not been cut, then they must be older or younger than the fault?",p0501,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.769
+5737a9afc3c5551400e51f61,Force,In what treatment are nonconservative and conservative forces described?,p1202,1.0,1.0,2.0,1.0,1.0,3.0,2.0,1.0,0.833
+572756fe708984140094dc72,Construction,What is the most common cause of injury on site?,p0594,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57107a3ea58dae1900cd69de,Huguenot,What southern city did the Huguenots settle near?,p0179,16.0,8.0,2.0,5.0,2.0,1.0,1.0,2.0,0.429
+57263cfcec44d21400f3dc90,Packet_switching,This type of system is known as,p0459,inf,inf,inf,inf,inf,inf,inf,inf,0.333
+572ff5fcb2c2fd1400568659,Rhine,What is the name of the old north branch of the Rhine?,p0922,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+573786b51c4567190057448f,Force,What is gravitational acceleration proportional to?,p1184,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+56de17f9cffd8e1900b4b5e0,Normans,Who was Margaret's brother?,p0019,4.0,1.0,19.0,1.0,1.0,inf,1.0,1.0,0.75
+572ff293947a6a140053ce56,Rhine,Which river joins the Rhine in Duisburg?,p0917,1.0,1.0,3.0,2.0,1.0,4.0,2.0,1.0,1.0
+5733dc95d058e614000b644d,French_and_Indian_War,What was Old Briton's response to Celeron?,p1127,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5733eb34d058e614000b65cd,French_and_Indian_War,What was William Johnson's Iroquois name?,p1133,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57267ebfdd62a815002e872d,Geology,What are among the most well known experiments in structural geology?,p0514,1.0,1.0,3.0,2.0,1.0,2.0,2.0,1.0,0.875
+57308ddc396df919000961a6,Imperialism,What were the native inhabitants of Australia called?,p1035,2.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,0.333
+572998673f37b319004784d5,Prime_number,What type of insect employs the use of prime numbers in its evolutionary strategy?,p0896,9.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+57308ddc396df919000961a7,Imperialism,When did Great Britain colonize Australia?,p1035,inf,inf,4.0,8.0,4.0,5.0,9.0,4.0,0.167
+572f7588947a6a140053c986,Rhine,What does the Wessel-Datteln canal run parallel to?,p0919,2.0,1.0,4.0,2.0,1.0,1.0,1.0,1.0,0.571
+572f60f4947a6a140053c8eb,Rhine,What is the bend of Rhine in Basel called?,p0913,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+572629c6271a42140099d6a4,Packet_switching,What did Davies call his system,p0454,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572ff430a23a5019007fcba9,Rhine,What part of the Rhine flows through North Rhine-Westphalia?,p0919,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+57286010ff5b5019007da1ca,University_of_Chicago,What role in economics did the university play a major part in?,p0735,1.0,1.0,1.0,1.0,2.0,1.0,1.0,2.0,0.625
+5737821cc3c5551400e51f1b,Force,What kind of self-consistent models are physicists trying to make that would create a theory of everything?,p1182,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572f64ccb2c2fd14005680b8,Rhine,What happened to the rate of flow in the Rhine during the Rhine straightening program?,p0914,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+56de10b44396321400ee2595,Normans,Who did the Normans team up with in Anatolia?,p0009,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572750e8dd62a815002e9af4,Construction,Who may seek changes or exemptions in the law that governs the land where the building will be built?,p0586,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.909
+56de3ebc4396321400ee26e8,Normans,What major conquest did Tancred play a roll in?,p0024,1.0,1.0,1.0,1.0,1.0,3.0,1.0,1.0,0.286
+572ffd75b2c2fd14005686e9,Rhine,"Besides the North Sea and the Irish Channel, what else was lowered in the last cold phase?",p0932,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.727
+5705ffde52bb891400689784,Southern_California,Which fault can produce a magnitude earthquake of 8.0?,p0106,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5730bc308ab72b1400f9c73e,Imperialism,How many provinces did the Ottoman empire contain in the 17th century?,p1063,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5730069004bcaa1900d77031,Rhine,How many branches does the Rhine branch into?,p0938,12.0,5.0,inf,9.0,1.0,5.0,6.0,1.0,0.4
+5729a03f1d04691400779596,Prime_number,What does quadratic reciprocity seek to achieve?,p0901,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+57108d69b654c5140001f986,Huguenot,What two areas in the Republic were first to grant rights to the Huguenots?,p0186,1.0,1.0,2.0,1.0,1.0,4.0,1.0,1.0,0.667
+571099b2b654c5140001f9b5,Huguenot,Why did Berlin Huguenots switch to German from French in their services?,p0197,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5730069004bcaa1900d7702f,Rhine,Where does the Ijssel branch flow?,p0938,3.0,3.0,3.0,3.0,1.0,3.0,3.0,1.0,0.6
+573776eec3c5551400e51eec,Force,Where will a canonball dropped from the crow's nest of a ship land according to Aristotle?,p1176,1.0,1.0,2.0,2.0,1.0,1.0,1.0,1.0,0.727
+570603c475f01819005e7882,Southern_California,"Southern California had a population of 22,680,010 according to the census from which year?",p0108,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.583
+572f5703a23a5019007fc574,Rhine,How long is the section of the Rhine near Chur?,p0907,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57107d73b654c5140001f91e,Huguenot,When was this edict declared?,p0181,3.0,4.0,2.0,3.0,3.0,2.0,3.0,3.0,0.333
+57296f293f37b319004783a6,Prime_number,What is the name of another algorithm useful for conveniently testing the primality of large numbers?,p0874,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57060a1175f01819005e78d6,Southern_California,What industry has managed to survive major military spending cutbacks?,p0112,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+572fe92204bcaa1900d76e99,Rhine,What does the flow of the Rhine being visible depend on?,p0911,1.0,1.0,2.0,1.0,1.0,9.0,1.0,1.0,0.571
+5705e26d75f01819005e76d8,Southern_California,The reasons for the las two counties to be added are based on what?,p0087,2.0,6.0,5.0,3.0,1.0,8.0,6.0,1.0,0.286
+5733d68ed058e614000b637f,French_and_Indian_War,What was the ratio of British settler to French?,p1122,inf,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+57286951ff5b5019007da210,University_of_Chicago,Who is the third riches man in America?,p0743,5.0,1.0,6.0,1.0,1.0,10.0,1.0,1.0,0.6
+573792ee1c456719005744bb,Force,What did electromagnetic theory finally lead to?,p1190,1.0,1.0,3.0,2.0,1.0,3.0,2.0,1.0,0.667
+573786b51c4567190057448e,Force,What could be attributed to gravity acceleration around the Earth?,p1184,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+57299d1c1d04691400779584,Prime_number,What do a and b represent in a Gaussian integer expression?,p0899,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+57297ed93f37b31900478462,Prime_number,What is the name of one impressive continuation of the Fermat primality test?,p0884,1.0,1.0,3.0,2.0,1.0,2.0,2.0,1.0,0.375
+5730a0778ab72b1400f9c60e,Imperialism,What were the two forms of environmental determinism?,p1046,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+571090abb654c5140001f997,Huguenot,What social construct did Huguenot refugees in Canterbury practice?,p0188,2.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.375
+572657d9dd62a815002e8231,Geology,Sedimentary rock can be turned into which of the three types of rock?,p0496,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5730aa52069b53140083221d,Imperialism,Where did Charles de Gaulle and the Free French run operations during World War 2?,p1051,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.538
+572ffb02b2c2fd14005686b7,Rhine,What rift system developed in the Alpine orogeny?,p0929,1.0,1.0,4.0,2.0,1.0,3.0,1.0,1.0,0.833
+572ffce5a23a5019007fcc17,Rhine,How far did the sea level drop in the ice ages?,p0931,1.0,1.0,4.0,1.0,1.0,1.0,1.0,1.0,0.625
+57286951ff5b5019007da20e,University_of_Chicago,What Microsoft CEO is also an alumni of the University of Chicago?,p0743,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+57108ee6a58dae1900cd6a1a,Huguenot,Where was the Gate of King Hugo?,p0187,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572657d9dd62a815002e8234,Geology,What changes the mineral content of a rock?,p0496,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57273a465951b619008f8700,Construction,What typically involves mass production of similar items without a designated purchaser?,p0573,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.9
+5705e63175f01819005e7720,Southern_California,The cities of Los Angeles and San Diego are a part of which state?,p0091,3.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.75
+57266193dd62a815002e832a,Geology,What types of waves do seismologists use to image the interior of the Earth?,p0499,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5729727baf94a219006aa43b,Prime_number,What is the name of one algebraic generalization prime numbers have inspired?,p0876,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.444
+572ffb02b2c2fd14005686b9,Rhine,What time did a river system develop in the Upper Rhine Graben?,p0929,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.889
+57308f6b8ab72b1400f9c581,Imperialism,Early Western texts referencing the East describe the people as being what?,p1036,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+57111ab8a58dae1900cd6c3d,Huguenot,Which areas of Northern Europe practiced those religions?,p0215,inf,inf,18.0,inf,inf,13.0,inf,inf,0.286
+5733f309d058e614000b6648,French_and_Indian_War,"Upon learning of a French scounting party in the area, what did Washington do?",p1137,1.0,1.0,3.0,2.0,1.0,3.0,2.0,1.0,0.6
+5727526cdd62a815002e9b10,Construction,What is a PPP also known as?,p0588,inf,inf,1.0,1.0,1.0,1.0,1.0,1.0,0.25
+5728510f4b864d1900164936,University_of_Chicago,Who is the university accredited by?,p0729,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.667
+5730a951069b531400832214,Imperialism,What did France offer that was rare by imperial standards?,p1050,3.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.429
+57264228ec44d21400f3dcf6,Packet_switching,Who founded Telnet,p0464,9.0,inf,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+570611c475f01819005e793e,Southern_California,The Port of Long Beach belongs to which region of California?,p0120,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+57060f3e75f01819005e7925,Southern_California,University City is an example of a business district located in which city?,p0117,1.0,1.0,7.0,2.0,1.0,9.0,2.0,1.0,0.714
+5705fc3a52bb89140068976a,Southern_California,What kind of climate does southern California maintain?,p0103,5.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+57283db6ff5b5019007d9fbf,University_of_Chicago,What is the name of the largest university press in the U.S?,p0717,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+572872dd2ca10214002da382,University_of_Chicago,Who was the second female Nobel laureate ?,p0750,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5733f410d058e614000b6666,French_and_Indian_War,What were British plans against French?,p1138,2.0,5.0,8.0,5.0,2.0,8.0,6.0,2.0,0.5
+572f7b33947a6a140053c9a4,Rhine,What does the Nederrikn's name change into?,p0921,13.0,14.0,2.0,3.0,1.0,1.0,1.0,1.0,0.333
+572f65e9b2c2fd14005680cd,Rhine,What is the average discharge of the Moselle to the Rhine?,p0915,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572744aff1498d1400e8f589,Construction,Building printing is making it possible to flexibly construct small commercial buildings and private habitations in what amount of time?,p0580,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.769
+57263fd138643c19005ad37d,Packet_switching,Were the centers profitable,p0462,1.0,1.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0
+56de4a89cffd8e1900b4b7bd,Normans,What is the Norman architecture idiom?,p0031,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57297bc9af94a219006aa4ca,Prime_number,What must the integer m be less than or equal to when performing trial division?,p0882,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.636
+572ff56304bcaa1900d76f2f,Rhine,How much of the Rhine flow does Ijssel carry?,p0921,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+56de1563cffd8e1900b4b5c3,Normans,What was the naval base called?,p0013,5.0,2.0,4.0,3.0,2.0,11.0,3.0,2.0,0.5
+5737a9afc3c5551400e51f64,Force,What is the law of thermodynamics associated with closed system heat exchange?,p1202,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+571090abb654c5140001f999,Huguenot,What is located on the site of The Weaving House currently?,p0188,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572989846aef051400154fc3,Prime_number,What does it mean when a harmonic series diverges?,p0889,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+573735e8c3c5551400e51e75,Force,Who develped the theory of relativity?,p1160,6.0,20.0,1.0,1.0,2.0,1.0,1.0,2.0,0.5
+5705eb3375f01819005e7764,Southern_California,What is the name given to the district that is associated with the motion picture industry?,p0093,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572978f91d046914007794d5,Prime_number,What work from around 300 BC has significant theorems about prime numbers?,p0880,2.0,2.0,1.0,2.0,2.0,1.0,2.0,2.0,0.583
+571099b2b654c5140001f9b4,Huguenot,What portion of Berlin's population spoke French by 1700?,p0197,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+5711119cb654c5140001fae4,Huguenot,What general religious belief did the nations that received Huguenot refugees have in common?,p0206,inf,inf,1.0,2.0,1.0,4.0,9.0,1.0,0.182
+5705f7c875f01819005e77dc,Southern_California,Where does southern California's megalopolis standard in terms of population nationwide?,p0101,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.4
+5706074552bb8914006897d6,Southern_California,Each of the extended metropolitan areas has a population that exceeds what number?,p0109,1.0,1.0,4.0,2.0,1.0,1.0,1.0,1.0,0.556
+5730ac782461fd1900a9cf75,Imperialism,When was the the second German empire founded?,p1053,2.0,1.0,1.0,1.0,3.0,4.0,2.0,3.0,0.6
+5733d2dbd058e614000b6339,French_and_Indian_War,What territory was ceded to Britain?,p1118,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.75
+5730ab63396df91900096261,Imperialism,When did the Germanic tribes claim territory in north and west Europe?,p1052,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.444
+57111ab8a58dae1900cd6c3f,Huguenot,What dual titles did Frederick William hold?,p0215,4.0,4.0,inf,5.0,2.0,18.0,6.0,2.0,0.286
+5737a0acc3c5551400e51f48,Force,What didn't Newton's mechanics affext?,p1196,6.0,3.0,11.0,6.0,1.0,13.0,7.0,1.0,0.429
+573735e8c3c5551400e51e73,Force,Who had mathmatical insite?,p1160,inf,inf,8.0,16.0,5.0,12.0,inf,inf,0.0
+572fe92204bcaa1900d76e98,Rhine,What does the word Rheinrinne translate to?,p0911,3.0,3.0,5.0,1.0,2.0,6.0,3.0,2.0,0.2
+57106185b654c5140001f8dc,Huguenot,The term may be related to what politician from Switzerland?,p0174,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+572fffb404bcaa1900d76ff2,Rhine,When did rapid warming begin and help vegetation?,p0934,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+57060a1175f01819005e78d4,Southern_California,Which type of livestock was the argricultural region known for?,p0112,inf,inf,1.0,2.0,2.0,4.0,8.0,2.0,0.167
+57378c9b1c456719005744aa,Force,Whatare the electrostatic and magnetic force awritten as the sum of?,p1188,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.667
+572853e8ff5b5019007da188,University_of_Chicago,What is the name of the university's core curriculum?,p0731,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572996c73f37b319004784b4,Prime_number,What is another type of public key cryptography algorithm?,p0895,1.0,1.0,1.0,1.0,1.0,2.0,2.0,1.0,0.571
+572683f95951b619008f7527,Geology,"In China, this person inferred that the land was formed by erosion of the mountains and by silt deposition, what was his name?",p0517,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.75
+56de3e414396321400ee26d8,Normans,What year did Roger de Tosny fail to accomplish what he set out to do?,p0023,1.0,1.0,5.0,1.0,1.0,7.0,1.0,1.0,0.417
+57284456ff5b5019007da05e,University_of_Chicago,How long did the 5th president's tenure last?,p0721,6.0,2.0,6.0,2.0,1.0,1.0,1.0,1.0,0.375
+572ffc0f947a6a140053cef2,Rhine,Where are the streams the Rhine captured?,p0930,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+56de49a8cffd8e1900b4b7a7,Normans,Who became the King of the Canary Islands?,p0029,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5705f36452bb89140068971c,Southern_California,"In the definition based off the mountain range, which region would the desert portions of north Los Angeles County be included in?",p0100,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.867
+572643de5951261400b5195a,Packet_switching,How many types of X.25 networks were there originally,p0466,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57286bf84b864d19001649d4,University_of_Chicago,"What alumni wrote ""The Closing of the American Mind""?",p0745,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5730a314069b5314008321ec,Imperialism,Which regions have temperate climates?,p1047,1.0,1.0,3.0,1.0,1.0,4.0,1.0,1.0,0.4
+57297d421d046914007794e7,Prime_number,What is the name of another type of modern primality test?,p0883,5.0,3.0,2.0,2.0,1.0,2.0,2.0,1.0,0.429
+5733f062d058e614000b6635,French_and_Indian_War,How did Saint-Pierre respond to Washington?,p1135,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5726356938643c19005ad2ff,Packet_switching,How is packet mode communication implemented,p0452,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+56de1728cffd8e1900b4b5d7,Normans,What was the Anglo-Norman language's final form?,p0017,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+5728683b3acd2414000df9b3,University_of_Chicago,What is the name of the university's summer festival?,p0742,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57109275b654c5140001f9a1,Huguenot,What persons were not allowed to settle in New France?,p0190,1.0,1.0,4.0,2.0,1.0,2.0,1.0,1.0,0.571
+57263b1638643c19005ad334,Packet_switching,What were X.25 and Frame relay used for,p0457,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+56de4a474396321400ee2786,Normans,Where are Jersey and Guernsey,p0030,1.0,1.0,3.0,1.0,1.0,4.0,1.0,1.0,0.667
+57378862c3c5551400e51f23,Force,When was the first measurement of the value of the Newton Universal Gravitation Constant?,p1185,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.875
+573009a004bcaa1900d77050,Rhine,When was the Rhine fully within the Holy Roman Empire?,p0943,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+57264586f1498d1400e8dac9,Packet_switching,Was the Use of the DATANET 1 name correct,p0468,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+573796edc3c5551400e51f33,Force,What does stong force act upon?,p1192,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5727502f708984140094dc08,Construction,The presence of who is highly likely even in small projects?,p0585,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.857
+571093aba58dae1900cd6a5e,Huguenot,What did the Edict do for Huguenots in France?,p0191,5.0,11.0,11.0,11.0,16.0,13.0,13.0,16.0,0.333
+5727565ef1498d1400e8f674,Construction,What is the average construction salary in the Middle East?,p0593,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+56de15104396321400ee25b9,Normans,What river was Petrela located by?,p0012,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572991943f37b319004784a4,Prime_number,Of what form is the infinite amount of primes that comprise the special cases of Schinzel's hypothesis?,p0892,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.727
+5729a3716aef05140015506e,Prime_number,Messiaen says that composition with prime numbers was inspired by what?,p0903,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+57377ec7c3c5551400e51f05,Force,How are the particle forces and accelerations explained as by gauge bosons exchange?,p1180,1.0,1.0,2.0,2.0,1.0,2.0,2.0,1.0,0.875
+57275411dd62a815002e9b30,Construction,"Who produces a list of requirements for a project, giving an overall view of the project's goals?",p0590,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9
+572feddda23a5019007fcb5e,Rhine,What happened with the ground water level with the Rhine straightening program?,p0914,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5725d34089a1e219009abf53,Packet_switching,What is Donald Davies credited with,p0450,1.0,1.0,6.0,2.0,1.0,2.0,1.0,1.0,0.75
+5730a4d02461fd1900a9cf2b,Imperialism,Where did France focus its efforts to rebuild its empire?,p1049,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5730ab63396df91900096264,Imperialism,Germany referred to which area more so than an actual country?,p1052,inf,5.0,1.0,1.0,1.0,1.0,1.0,1.0,0.444
+5728759cff5b5019007da25c,University_of_Chicago,What Shakespeare scholar is currently on the university's faculty?,p0752,10.0,1.0,7.0,2.0,1.0,1.0,1.0,1.0,0.714
+5730aef38ab72b1400f9c682,Imperialism,"Besides Africa, where did Germany have imperial interests?",p1054,1.0,1.0,2.0,2.0,1.0,1.0,1.0,1.0,0.625
+56de16ca4396321400ee25c8,Normans,Who was the ruling class ahead of the Normans?,p0016,1.0,1.0,3.0,1.0,1.0,2.0,1.0,1.0,0.6
+5730b8ca8ab72b1400f9c705,Imperialism,When was Isiah Bowman appointed to President Wilson's Inquiry?,p1061,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.875
+5705fb7f52bb891400689750,Southern_California,What is the main gap to continued urbanization?,p0102,2.0,1.0,inf,2.0,1.0,inf,2.0,1.0,0.8
+57107932a58dae1900cd69cd,Huguenot,By what name is that first Huguenot church known today?,p0178,10.0,2.0,inf,5.0,3.0,7.0,3.0,3.0,0.714
+5737958b1c456719005744c5,Force,What is needed to pack electrons densely together?,p1191,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+572ff56304bcaa1900d76f30,Rhine,What does the Nederrijn change it's name to?,p0921,1.0,1.0,4.0,1.0,2.0,1.0,1.0,2.0,0.5
+57378b141c456719005744a0,Force,What space-time path is seen as a curved line in space?,p1187,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+57297a276aef051400154f8c,Prime_number,Of what form do Mersenne primes take?,p0881,6.0,3.0,2.0,3.0,2.0,1.0,1.0,2.0,0.5
+572671a5f1498d1400e8dfe8,Geology,What causes rock extension?,p0507,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+571093aba58dae1900cd6a60,Huguenot,What religion did Henry renounce upon ascending the throne?,p0191,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.375
+5730ab63396df91900096260,Imperialism,Where were the Germanic tribes originally located?,p1052,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57379a4b1c456719005744ce,Force,What occurs when electron clouds overlap from different atoms?,p1194,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.556
+572750e8dd62a815002e9af3,Construction,What are malum prohibitum considerations?,p0586,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57108073b654c5140001f925,Huguenot,What were the civil wars caused by the Huguenots called?,p0183,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+5737a84dc3c5551400e51f5a,Force,Why are some forces due to that are impossible to model?,p1201,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57300888b2c2fd1400568775,Rhine,How many legions in five bases were along the Rhine by the Romans?,p0941,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5728659f4b864d190016498e,University_of_Chicago,What is the name of the student improvisational theater troupe?,p0739,1.0,1.0,4.0,2.0,1.0,4.0,2.0,1.0,0.667
+5705fec152bb89140068977c,Southern_California,What magnitude was the 1994 Northridge earthquake?,p0105,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5730b541396df919000962c4,Imperialism,When did the Spanish and Portuguese colonies gain their independance.,p1058,2.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.714
+5727502f708984140094dc09,Construction,Who studies the expected monetary flow over the life of the project and to monitor the payouts throughout the process?,p0585,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.917
+573735e8c3c5551400e51e74,Force,How long did it take to improve on Sir Isaac Newton's laws of motion?,p1160,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.545
+5725d34089a1e219009abf52,Packet_switching,What did this concept contradict,p0450,1.0,1.0,inf,3.0,1.0,inf,3.0,1.0,0.5
+572985011d04691400779501,Prime_number,What is name of the function used for the largest integer not greater than the number in question?,p0887,1.0,1.0,3.0,1.0,1.0,3.0,1.0,1.0,0.8
+572998673f37b319004784d8,Prime_number,What is the logic behind the cicadas prime number evolutionary strategy?,p0896,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5726398589a1e219009ac589,Packet_switching,What is a connection identifier,p0456,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5730b6592461fd1900a9cfd2,Imperialism,Rudyard Kipling was an influential spokesman for what?,p1059,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+572744aff1498d1400e8f58a,Construction,Dutch architect Janjaap Ruijssenaars's performative architecture 3D-printed building is scheduled to be built when?,p0580,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.923
+57378e311c456719005744b0,Force,When did the origins of magnetic and electric fields occur?,p1189,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+572fff45947a6a140053cf26,Rhine,What was the source of the Rhine in the last Ice Age?,p0933,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57373a9fc3c5551400e51e7d,Force,What is the strongest main interaction?,p1161,2.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5705fc3a52bb89140068976c,Southern_California,What is the low end of the temperature range in summer?,p0103,inf,2.0,6.0,2.0,5.0,6.0,3.0,5.0,0.5
+5711163bb654c5140001fb15,Huguenot,From whom did the Huguenots purchase the land where they settled?,p0211,inf,7.0,inf,10.0,4.0,12.0,11.0,4.0,0.625
+572f57c704bcaa1900d7686f,Rhine,What is the delta in the Rhine delimited in the east by?,p0908,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57340b1bd058e614000b6869,French_and_Indian_War,Who issued the Royal Proclamation of 1763?,p1158,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5705e99452bb89140068968c,Southern_California,What is the smallest geographical region discussed?,p0092,inf,inf,inf,inf,inf,inf,inf,inf,0.0
+571090abb654c5140001f996,Huguenot,What house was the site of a weaving school in Canterbury?,p0188,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5710968aa58dae1900cd6a89,Huguenot,What characteristic identifies the French ancestry of some South Africans?,p0194,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57300c67947a6a140053cff0,Rhine,What was the accepted length of the Rhine prior to 1932?,p0947,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572970c11d04691400779466,Prime_number,What theorem states that the probability that a number n is prime is inversely proportional to its logarithm?,p0875,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.818
+572855973acd2414000df927,University_of_Chicago,How many public charter schools does the university run?,p0732,2.0,1.0,8.0,1.0,1.0,5.0,1.0,1.0,0.625
+5730909d8ab72b1400f9c58c,Imperialism,What were blank spaces used for on nineteenth-century maps?,p1037,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57108198b654c5140001f939,Huguenot,What northern province in France has a large protestant population?,p0184,17.0,2.0,1.0,1.0,1.0,2.0,2.0,1.0,0.375
+572870b2ff5b5019007da225,University_of_Chicago,What university alumni member was known for his work on portfolio theory?,p0748,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+570602fa52bb89140068979f,Southern_California,"Outside of national recognition, what other kind of recognition do some of the cities get?",p0107,2.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.3
+57263677ec44d21400f3dc49,Packet_switching,What concept was developed by Baran while researching at RAND,p0453,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+57111428b654c5140001fb00,Huguenot,What group killed thousands of Huguenots?,p0209,3.0,1.0,9.0,2.0,3.0,7.0,2.0,3.0,0.8
+57340111d058e614000b677d,French_and_Indian_War,What was causing New France to have issues with resupplying?,p1150,inf,3.0,3.0,1.0,1.0,1.0,1.0,1.0,0.429
+57107e6ca58dae1900cd69f5,Huguenot,How did the Huguenots defend themselves?,p0182,1.0,18.0,2.0,3.0,5.0,3.0,5.0,5.0,0.2
+572f5875947a6a140053c89e,Rhine,What is expected with the continuous input of sediment into the Dornbirner Ach?,p0909,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+5706149552bb891400689884,Southern_California,When is the suspended team scheduled to return?,p0123,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572754fff1498d1400e8f660,Construction,Who is required to verify and have existing utility lines marked?,p0591,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.875
+57300bf504bcaa1900d77089,Rhine,When was Operation Market Garden?,p0946,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,1.0
+56de3f784396321400ee26fc,Normans,What year did the storm hit Richard's fleet?,p0026,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572867543acd2414000df9a3,University_of_Chicago,What is the name of the co-ed community service fraternity?,p0741,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+573062662461fd1900a9cdfb,Imperialism,"Informal imperialism is still dominant; however, less what?",p1027,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.857
+572fff45947a6a140053cf28,Rhine,When was the Last Glacial Maximum?,p0933,3.0,2.0,2.0,2.0,2.0,3.0,2.0,2.0,1.0
+5711163bb654c5140001fb13,Huguenot,What present day county is New Rochelle in?,p0211,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5734025d4776f419006616c6,French_and_Indian_War,How many of the Pitt's planned expeditions were successful?,p1151,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57300911947a6a140053cfb9,Rhine,Who is the hero who killed a dragon on the Drachenfels?,p0942,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57263cfcec44d21400f3dc8f,Packet_switching,What did the Apple system assign automatically,p0459,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5726398589a1e219009ac58b,Packet_switching,Is the packet header long,p0456,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572fe9b3947a6a140053cde4,Rhine,There's a rough border between Switzerland and what other country formed by the Rhine?,p0912,2.0,1.0,3.0,2.0,2.0,6.0,2.0,2.0,0.6
+57286bf84b864d19001649d2,University_of_Chicago,What alumni member also write the bestseller Before I Fall?,p0745,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+5733d13e4776f419006612c7,French_and_Indian_War,In 1755 what fort did British capture?,p1116,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.667
+573009a004bcaa1900d77052,Rhine,Who sold the Upper Rhine to Burgundy?,p0943,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5710eca0a58dae1900cd6b3e,Huguenot,When were these settlers naturalized as English colonists?,p0201,1.0,1.0,4.0,1.0,1.0,1.0,1.0,1.0,0.667
+57378e311c456719005744b2,Force,How many vector equations did Heaviside and Gibbs reformilate Maxwell's 20 scalar equtions into?,p1189,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.538
+57309ef18ab72b1400f9c603,Imperialism,Hobson argued that imperialism was an international what?,p1045,1.0,1.0,1.0,1.0,1.0,2.0,2.0,1.0,0.8
+5730b1022461fd1900a9cfa4,Imperialism,What happened as a result of the Russo-Japanese War?,p1055,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5733d7cbd058e614000b63ac,French_and_Indian_War,What tribes were in Father Le Loutre's War?,p1123,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.875
+5733e8ae4776f419006614a7,French_and_Indian_War,How many were in Langlades expedition?,p1131,10.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.4
+57273a465951b619008f8703,Construction,Construction takes place on location for who?,p0573,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572ff673b2c2fd1400568669,Rhine,What is the name of the Delta in the Netherlands?,p0923,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+573060b48ab72b1400f9c4c7,Imperialism,By what means is imperialism usually administered?,p1026,1.0,1.0,2.0,1.0,1.0,3.0,1.0,1.0,0.4
+572989846aef051400154fc2,Prime_number,What property of the harmonic series 1 + 1/2 + 1/3 + 1/4 + ... shows that there is an infinite number of primes?,p0889,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572ff293947a6a140053ce52,Rhine,What did industry do to the Rhine until the 1980s?,p0917,1.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.571
+5706143575f01819005e7954,Southern_California,What is the lone MLS team that belongs to southern California?,p0122,18.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+57300c67947a6a140053cff2,Rhine,in 1932 what was the Rhine measurement changed to?,p0947,5.0,1.0,2.0,2.0,1.0,2.0,2.0,1.0,0.4
+573007fab2c2fd140056876c,Rhine,The Rhine and what other river were accepted as the Germanic frontier?,p0940,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+570610b275f01819005e792a,Southern_California,What is the second busiest airport in the United States?,p0118,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5729727baf94a219006aa438,Prime_number,What is the name of the supposition that there are infinite pairs of primes whose difference is 2?,p0876,2.0,2.0,5.0,2.0,1.0,7.0,2.0,1.0,0.667
+57267ebfdd62a815002e872c,Geology,Zones in which mountains are built along convergent tectonic plate boundaries are called what?,p0514,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.818
+5737432bc3c5551400e51e99,Force,"Whose First Law of Motion says that unless acted upon be forces, objects would continue to move at a constant velocity?",p1164,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572fe288a23a5019007fcada,Rhine,What is the Rhine called in Dutch?,p0905,inf,11.0,14.0,14.0,4.0,13.0,14.0,4.0,0.5
+573092088ab72b1400f9c598,Imperialism,Which is older the British Empire or the Ethiopian Empire?,p1038,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+571093aba58dae1900cd6a5d,Huguenot,When did Henry issue the Edict of Nantes?,p0191,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5729727baf94a219006aa437,Prime_number,What is the name of the supposition that any number larger than 2 can be represented as the sum of two primes?,p0876,4.0,4.0,3.0,3.0,2.0,5.0,5.0,2.0,0.538
+572fec30947a6a140053cdf5,Rhine,What ends at this bend in the Rhine?,p0913,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572647e2dd62a815002e805d,Packet_switching,What did NSFNET promote,p0471,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57273d8bf1498d1400e8f4fe,Construction,What are the three sectors of construction?,p0575,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57111992b654c5140001fb46,Huguenot,What London neighborhood attracted Huguenot refugees?,p0214,1.0,1.0,2.0,1.0,1.0,18.0,2.0,1.0,0.5
+5726431aec44d21400f3dd15,Packet_switching,How did user of Tymnet connect,p0465,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+56de40da4396321400ee270a,Normans,Who led Richard's troops when Cyprus was conquered?,p0027,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572669a9dd62a815002e8416,Geology,Which principle is based on the appearance of fossils in sedimentary rocks?,p0503,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5706143575f01819005e7952,Southern_California,The Los Angeles Angels of Anaheim are from which sport?,p0122,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+56de17f9cffd8e1900b4b5e2,Normans,When was Scotland invaded by William?,p0019,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+570603c475f01819005e7884,Southern_California,What is the state average growth rate?,p0108,1.0,1.0,2.0,1.0,1.0,5.0,2.0,1.0,0.8
+5710f114a58dae1900cd6b64,Huguenot,What Catholic Church liturgical belief did Lortie criticize openly?,p0203,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.222
+572f7588947a6a140053c985,Rhine,What is the Canal in Wesel?,p0919,1.0,1.0,4.0,2.0,1.0,1.0,1.0,1.0,0.667
+57108198b654c5140001f93a,Huguenot,What is the southern region where protestants are concentrated?,p0184,3.0,3.0,3.0,1.0,1.0,4.0,4.0,1.0,0.5
+572ffce5a23a5019007fcc19,Rhine,"During glacial times, where was the mouth of the Rhine located?",p0931,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+5730a314069b5314008321eb,Imperialism,Who thought the world could be split into climatic zones?,p1047,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+5710ed7bb654c5140001fa2e,Huguenot,What leader led the Dutch Revolt and wrote Apologie?,p0202,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+572669a9dd62a815002e8418,Geology,The fact that not all fossils may be found globally at the same time causes the principle to become what?,p0503,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+572867543acd2414000df9a5,University_of_Chicago,How many fraternities form the University of Chicago Interfraternity Council?,p0741,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5728759cff5b5019007da25e,University_of_Chicago,What paleontologists are currently on the university's faculty?,p0752,18.0,1.0,3.0,1.0,1.0,9.0,1.0,1.0,0.667
+57284d484b864d1900164902,University_of_Chicago,What administration did Ludwig Mies van der Rohe designa buiding?,p0726,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.6
+57379829c3c5551400e51f3d,Force,What does the W and Z boson exchange create?,p1193,2.0,1.0,8.0,2.0,1.0,6.0,2.0,1.0,0.571
+57263ea0271a42140099d7c6,Packet_switching,What did DECnet phase 2 become,p0461,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+5710f2e2a58dae1900cd6b72,Huguenot,What war in Ireland featured Huguenot regiments?,p0204,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+573085ea8ab72b1400f9c550,Imperialism,What is colonialism's core meaning?,p1031,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+573750f61c45671900574469,Force,What has an equivalence between mass and space-time?,p1167,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+5737a5931c456719005744e7,Force,Where does centripetal force go?,p1199,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+573093598ab72b1400f9c5b1,Imperialism,Which historic empire used cultural imperialism to sway local elites?,p1039,4.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.444
+5730aef38ab72b1400f9c685,Imperialism,When did Germany found their first settlement?,p1054,9.0,inf,3.0,6.0,1.0,4.0,8.0,1.0,0.167
+5710e8c8a58dae1900cd6b27,Huguenot,"After Huguenots fled France, their last remaining bastion was where?",p0198,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+57340b1bd058e614000b686a,French_and_Indian_War,What was the objective of Royal Proclamation of 1763?,p1158,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5705ffde52bb891400689788,Southern_California,The earthquake forecast models what features of earthquakes in California?,p0106,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572f6ec7a23a5019007fc622,Rhine,There's a UNESCO World Heritage site in the Rhine Gorge between the Koblenz and what?,p0918,1.0,1.0,2.0,2.0,1.0,2.0,2.0,1.0,0.8
+572ff56304bcaa1900d76f2e,Rhine,"Other than the Ijssel, where does the water from the Pannerdens Kanaal redsitrubute?",p0921,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+57267947f1498d1400e8e0f0,Geology,What type of microscope is used by petrologists?,p0511,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+57275411dd62a815002e9b31,Construction,Who presents different ideas about how to accomplish goals?,p0590,1.0,1.0,2.0,1.0,1.0,3.0,1.0,1.0,0.875
+573085ea8ab72b1400f9c54c,Imperialism,Political advantage is an attribute of which state policies?,p1031,3.0,2.0,12.0,4.0,2.0,13.0,3.0,2.0,0.5
+5733f1784776f41900661575,French_and_Indian_War,How many men did Duquesne send to relieve Saint-Pierre ?,p1136,1.0,1.0,1.0,1.0,1.0,2.0,2.0,1.0,0.556
+5705edcd52bb8914006896cd,Southern_California,"Other than Point Conception, what landmark is used in the other definition of southern California?",p0096,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.7
+572fe4a304bcaa1900d76e56,Rhine,What delimits the delta of the Rhine in the East?,p0908,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+56ddde6b9a695914005b962a,Normans,From which countries did the Norse originate?,p0000,10.0,14.0,2.0,4.0,2.0,3.0,4.0,2.0,0.333
+57274046dd62a815002e9a14,Construction,"Who acts as laborer, paymaster, and design team for a renovation project?",p0578,1.0,1.0,3.0,2.0,1.0,4.0,2.0,1.0,0.875
+57377083c3c5551400e51ee2,Force,Objects of constant density are proportional to volume by what force to define standard weights?.,p1175,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9
+572ff35f947a6a140053ce66,Rhine,"Besides viniculture, what is the other dominate economic sector in the middle rhine?",p0918,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57108d69b654c5140001f983,Huguenot,What country initially received the largest number of Huguenot refugees?,p0186,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572665ff708984140094c4c3,Geology,What principle relates to the formation of faults and the age of the sequences through which they cut?,p0501,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57111992b654c5140001fb44,Huguenot,When was the charter for this church signed?,p0214,10.0,4.0,inf,10.0,1.0,19.0,9.0,1.0,0.5
+5726385e271a42140099d798,Packet_switching,How are the packets routed,p0455,3.0,1.0,3.0,1.0,1.0,2.0,1.0,1.0,0.667
+5706149552bb891400689883,Southern_California,What was the name of the stadium that the teams played in?,p0123,2.0,2.0,2.0,2.0,1.0,4.0,2.0,1.0,0.4
+57300580b2c2fd1400568751,Rhine,When did embankment of the major Rhine distributaries take palce?,p0937,2.0,1.0,9.0,1.0,1.0,9.0,1.0,1.0,0.5
+57267d52708984140094c7d9,Geology,What type of geologists give information about strain within the crystalline structure of the rocks?,p0513,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.818
+57111ab8a58dae1900cd6c40,Huguenot,What military impact did Huguenot immigration have on Frederick's army?,p0215,11.0,4.0,1.0,1.0,3.0,1.0,1.0,3.0,0.3
+5711119cb654c5140001fae5,Huguenot,What area in South Africa accepted Huguenot colonists?,p0206,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.571
+570614ff52bb89140068988e,Southern_California,The two listed teams play for which NCAA group?,p0124,1.0,4.0,1.0,2.0,1.0,1.0,2.0,1.0,0.286
+5705fec152bb89140068977b,Southern_California,"Generally speaking, what size are the earthquakes that hit southern California?",p0105,8.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.375
+57286951ff5b5019007da211,University_of_Chicago,What Goldman Sachs CEO is also an alumni of the University of Chicago?,p0743,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.625
+570610b275f01819005e792e,Southern_California,What is the world's busiest general aviation airport?,p0118,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+572ff935b2c2fd140056869d,Rhine,What does a high tide risk near lands?,p0927,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+572973f76aef051400154f0e,Prime_number,What type of numbers are always multiples of 2?,p0877,1.0,3.0,13.0,6.0,1.0,1.0,1.0,1.0,0.5
+5726472bdd62a815002e8042,Packet_switching,what is Internet2,p0470,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5733cff84776f419006612b4,French_and_Indian_War,Where was war fought?,p1115,6.0,5.0,2.0,2.0,1.0,4.0,4.0,1.0,0.667
+5726398589a1e219009ac588,Packet_switching,What does connection orientation require,p0456,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+572856beff5b5019007da192,University_of_Chicago,What is the name given to the university's main library?,p0733,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.571
+57308ddc396df919000961a4,Imperialism,Imperialism is most often associated with which sovereignty?,p1035,8.0,4.0,14.0,6.0,4.0,15.0,6.0,4.0,0.5
+572fe41e04bcaa1900d76e4d,Rhine,What is the height of the section that turns north?,p0907,1.0,1.0,6.0,1.0,1.0,7.0,1.0,1.0,0.8
+5710eca0a58dae1900cd6b3d,Huguenot,How many settlers original settled in Manakintown?,p0201,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5706155352bb891400689895,Southern_California,At which level of education is this sport becoming more popular?,p0125,1.0,3.0,1.0,2.0,1.0,1.0,2.0,1.0,0.286
+572f5703a23a5019007fc575,Rhine,What is the alpine valley that the Rhine flows through?,p0907,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57308ddc396df919000961a8,Imperialism,Terra Nullius is a Latin expression meaning what in English?,p1035,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+573081c2069b531400832136,Imperialism,One country's authority over a number of others would constitute the original country as what?,p1029,inf,inf,2.0,5.0,1.0,4.0,10.0,1.0,0.364
+570611c475f01819005e793d,Southern_California,What is the second busiest container port in the United States?,p0120,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+5710eca0a58dae1900cd6b3b,Huguenot,In what area of this British colony were Huguenot land grants?,p0201,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.875
+5730b4282461fd1900a9cfc7,Imperialism,What policy did Stalin implement shortly after Lenin's Death?,p1057,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+573083dc2461fd1900a9ce71,Imperialism,Imperialism and colonialism both assert a states dominance over what?,p1030,2.0,3.0,2.0,2.0,3.0,3.0,4.0,3.0,0.5
+57264586f1498d1400e8dac6,Packet_switching,What was DATANET 1,p0468,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57107c24a58dae1900cd69e8,Huguenot,Who was Louis XIV's main rival?,p0180,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+573796edc3c5551400e51f35,Force,What is the force between nucleons?,p1192,1.0,1.0,2.0,2.0,1.0,2.0,2.0,1.0,0.75
+5710968aa58dae1900cd6a88,Huguenot,Where can one find the formerly Huguenot farms in South Africa?,p0194,7.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.444
+57263b1638643c19005ad335,Packet_switching,What supplanted Frame Relay and X.25,p0457,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5710f114a58dae1900cd6b63,Huguenot,Who was the famous Huguenot theologian and writer in London?,p0203,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.833
+572671a5f1498d1400e8dfe7,Geology,Rocks that are a depth where they are ductilely stretched are also often what?,p0507,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5733faaf4776f41900661632,French_and_Indian_War,Where was Shirley planning an expedition?,p1144,2.0,2.0,1.0,2.0,1.0,2.0,2.0,1.0,0.75
+5730b7ce069b5314008322c7,Imperialism,What did Smedley Butler call US foreign Policy?,p1060,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+572ffce5a23a5019007fcc16,Rhine,How many major ice ages have occurred?,p0931,1.0,1.0,5.0,2.0,1.0,1.0,1.0,1.0,0.714
+5710eb6fb654c5140001fa18,Huguenot,What present-day area was this settlement near?,p0200,3.0,1.0,8.0,4.0,4.0,12.0,1.0,4.0,0.833
+5730bb522461fd1900a9d015,Imperialism,Who does Edward Said say is being attacked by US imperialism?,p1062,6.0,3.0,1.0,1.0,6.0,1.0,1.0,6.0,0.444
+57267ebfdd62a815002e872e,Geology,Horizontal layers of what are pulled along a surface into a back stop in analog versions of orogenic wedge experiments?,p0514,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.923
+57266193dd62a815002e832e,Geology,Recently a more detailed model of the Earth was developed. Seismologists were able to create this using images of what from the interior of the Earth?,p0499,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.867
+572864542ca10214002da2df,University_of_Chicago,The Maroons compete in what league division?,p0738,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+572fe53104bcaa1900d76e6b,Rhine,Why was the Rhine regulated?,p0909,11.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.667
+572843304b864d190016484b,University_of_Chicago,Who disliked the affiliate program?,p0720,3.0,1.0,8.0,1.0,1.0,1.0,1.0,1.0,1.0
+573403394776f419006616e0,French_and_Indian_War,What impact did this loss have on Abercrombie?,p1152,1.0,3.0,1.0,2.0,1.0,1.0,2.0,1.0,0.167
+57286ab72ca10214002da31f,University_of_Chicago,What alumni was also Obama's campaign adviser?,p0744,2.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.429
+5705fd8475f01819005e7844,Southern_California,The mountain ranges tail off into what kind of geographical formation?,p0104,9.0,inf,4.0,8.0,4.0,5.0,8.0,4.0,0.125
+572987e46aef051400154fa5,Prime_number,"If q=9 and a=3,6 or 9, how many primes would be in the progression?",p0888,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.778
+572686ac5951b619008f75ac,Geology,To whom did William Maclure submit the map?,p0519,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5705fb7f52bb891400689752,Southern_California,Who considers Los Angeles County to be a separate metropolitan area?,p0102,4.0,1.0,7.0,2.0,1.0,2.0,1.0,1.0,0.875
+57106d2fb654c5140001f8f1,Huguenot,France laid siege to Montpellier in what year?,p0176,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+57263dcd89a1e219009ac5a5,Packet_switching,This network influenced later models of,p0460,1.0,1.0,4.0,1.0,1.0,4.0,1.0,1.0,0.75
+57274e975951b619008f87f9,Construction,What project structures assist the owner in integration?,p0583,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57107932a58dae1900cd69ca,Huguenot,When did Huguenots colonize in North America?,p0178,4.0,10.0,13.0,10.0,1.0,6.0,9.0,1.0,0.5
+57377862c3c5551400e51ef3,Force,What occurs when traveling across a surface at a constant velocity with regard to friction?,p1177,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.7
+57299326af94a219006aa515,Prime_number,"Besides the study of prime numbers, what general theory was considered the official example of pure mathematics?",p0893,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+5733fc6ed058e614000b6710,French_and_Indian_War,What was the attack on the British weakness?,p1146,1.0,1.0,inf,1.0,1.0,inf,1.0,1.0,0.75
+5737a9afc3c5551400e51f62,Force,What changes macroscopic closed system energies?,p1202,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+572861cc4b864d1900164960,University_of_Chicago,When did the university start having a bachelor's degree program in Cinema & Media studies?,p0736,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57378e311c456719005744af,Force,Who first fully explained the origins of magnetic and electric fields?,p1189,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5706155352bb891400689894,Southern_California,What is a growing sport in southern California?,p0125,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572f5533a23a5019007fc55c,Rhine,Where does the Rhine empty?,p0904,inf,1.0,7.0,1.0,2.0,6.0,1.0,2.0,0.5
+5730a4d02461fd1900a9cf2a,Imperialism,When did France begin in earnest to rebuild its global empire?,p1049,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572683f95951b619008f7526,Geology,"Living from 973–1048 CE he was one of the earliest Persian geologists, what was his name?",p0517,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.769
+5730909d8ab72b1400f9c58b,Imperialism,What provided an incentive to western empires to colonize Africa?,p1037,3.0,1.0,8.0,1.0,1.0,11.0,2.0,1.0,0.571
+57111ab8a58dae1900cd6c3c,Huguenot,What protestant religions made Northern European counties safe for Huguenot immigration?,p0215,inf,inf,8.0,14.0,3.0,7.0,13.0,3.0,0.2
+5710f114a58dae1900cd6b60,Huguenot,What English law made that country more welcoming to Huguenots?,p0203,inf,inf,14.0,inf,inf,14.0,inf,inf,0.125
+571094b7a58dae1900cd6a68,Huguenot,How many Huguenots emigrated to North America as colonists?,p0192,1.0,1.0,1.0,1.0,1.0,12.0,1.0,1.0,0.571
+572970c11d04691400779467,Prime_number,When was the prime number theorem proven?,p0875,1.0,1.0,3.0,1.0,1.0,3.0,1.0,1.0,0.8
+57296f293f37b319004783a7,Prime_number,As of January 2016 how many digits does the largest known prime consist of?,p0874,2.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.7
+573792ee1c456719005744bc,Force,What are the wave-particles called that mediate all electromagnetic phenomena?,p1190,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57268882f1498d1400e8e307,Geology,What doctrine did the doctrine of the Principles of Geology successfully promote?,p0520,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+5733dd4f4776f419006613ab,French_and_Indian_War,How were leaders back in Europe feeling about news from Celeron expedition?,p1128,inf,inf,1.0,2.0,3.0,2.0,4.0,3.0,0.273
+5733ef47d058e614000b662b,French_and_Indian_War,Governon Robert Dinwiddie had an investment in what significan company?,p1134,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.375
+57108c95b654c5140001f979,Huguenot,What city north of New York was settled by Huguenots?,p0185,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+572f7588947a6a140053c988,Rhine,How wide is the Rhine in Germany between Emmrich and Cleves?,p0919,1.0,1.0,1.0,1.0,1.0,5.0,1.0,1.0,0.714
+572f567cb2c2fd1400568043,Rhine,What has shortened the Rhine river?,p0906,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+5737a9afc3c5551400e51f63,Force,What is the exchange of heat associated with?,p1202,5.0,1.0,3.0,1.0,1.0,4.0,1.0,1.0,0.5
+572648d1708984140094c15e,Packet_switching,What did vBNS do,p0472,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.25
+56dde27d9a695914005b9652,Normans,What part of France were the Normans located?,p0005,inf,10.0,inf,15.0,7.0,inf,15.0,7.0,0.333
+57373d0cc3c5551400e51e89,Force,What did Aristotle refer to forced motion as?,p1162,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5733d13e4776f419006612c6,French_and_Indian_War,"Why did British operation fail in 1755, 56, 57?",p1116,1.0,1.0,4.0,1.0,1.0,2.0,1.0,1.0,0.5
+5733e771d058e614000b6548,French_and_Indian_War,"When a commission reached no decision, what happened?",p1130,2.0,1.0,inf,2.0,1.0,inf,2.0,1.0,0.5
+572648d1708984140094c160,Packet_switching,By 199 how many universities were connected,p0472,inf,inf,inf,inf,inf,1.0,1.0,1.0,0.333
+572864542ca10214002da2e0,University_of_Chicago,The university was a founding force behind what conference?,p0738,1.0,1.0,7.0,1.0,1.0,5.0,1.0,1.0,0.5
+5711163bb654c5140001fb16,Huguenot,What French City was New Rochelle named after?,p0211,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+570603c475f01819005e7885,Southern_California,What kind of economy did northern California start to grow in the 2000s?,p0108,1.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.444
+57378e311c456719005744b3,Force,Who discovered that magnetic and electric could self-generate?,p1189,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+572980f9af94a219006aa4d3,Prime_number,What test is especially useful for numbers of the form 2p - 1?,p0885,2.0,1.0,2.0,1.0,1.0,3.0,2.0,1.0,0.625
+5730bd00069b5314008322db,Imperialism,What ended Turkish imperial Ambitions?,p1064,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+572ff430a23a5019007fcbad,Rhine,How wide is the Rhine in Germany?,p0919,2.0,1.0,8.0,1.0,7.0,10.0,1.0,7.0,0.75
+57340d124776f419006617c1,French_and_Indian_War,When was Spanish takeover of Louisiana Territory complete?,p1159,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5730bb522461fd1900a9d012,Imperialism,the US expansion Westward could be viewed as what type of colonialism?,p1062,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+5733db8dd058e614000b6429,French_and_Indian_War,Who was on Celeron's expedition?,p1126,1.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+573009a004bcaa1900d7704f,Rhine,When did the Rhine become borders with Francia?,p0943,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+572673f5708984140094c69d,Geology,What type of gradients are formed by faulting and other deformational processes?,p0508,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57263fd138643c19005ad37c,Packet_switching,The 4 sales and service centers are viewed as,p0462,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+56de16ca4396321400ee25c7,Normans,When was the Battle of Hastings?,p0016,2.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,0.667
+5706155352bb891400689896,Southern_California,What is rugby rapidly becoming with high schools?,p0125,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5
+572f58d9a23a5019007fc580,Rhine,What does Untersee mean?,p0910,2.0,2.0,inf,3.0,1.0,inf,4.0,1.0,0.25
+5705e33f52bb89140068964c,Southern_California,What is the name of the region that is not defined by the eight or 10 county definitions?,p0088,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.375
+572849b4ff5b5019007da0f2,University_of_Chicago,When did the university decide to start multimillion-dollar expansion projects?,p0724,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+5728742cff5b5019007da247,University_of_Chicago,What mathematician was also apart of the university's faculty?,p0751,inf,4.0,2.0,2.0,1.0,2.0,2.0,1.0,0.429
+57286951ff5b5019007da20f,University_of_Chicago,Who was the founder of the Oracle Corporation?,p0743,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5705e3f252bb89140068966b,Southern_California,How many metropolitan areas does Southern California's population encompass?,p0089,3.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.7
+57300bf504bcaa1900d7708b,Rhine,What was the Warsaw Pact war plan?,p0946,4.0,1.0,inf,3.0,1.0,inf,3.0,1.0,0.8
+572632ceec44d21400f3dc30,Packet_switching,What was the goal of the system,p0450,4.0,3.0,inf,6.0,1.0,inf,6.0,1.0,0.667
+5737a5931c456719005744eb,Force,What is resposible for speeding up or slowing down an object?,p1199,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+57284d484b864d1900164903,University_of_Chicago,What public policy school found it's home in the building that Ludwig Mies van der Rohe designed?,p0726,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.857
+572742bd5951b619008f8787,Construction,Residential construction can generate what is not carefully planned?,p0579,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.857
+572973f76aef051400154f0b,Prime_number,What are the specific divisors of all even numbers larger than 2?,p0877,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.778
+5730042804bcaa1900d77013,Rhine,What country did the Rhine continue to rise during the holocene?,p0936,1.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.5
+572ff430a23a5019007fcbaa,Rhine,What is the region called that is the largest conurbation of the Rhine?,p0919,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.667
+57265d08708984140094c399,Geology,What is another word for the Earth's upper mantle?,p0497,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+572fe60fb2c2fd140056858c,Rhine,"Besides Germany and Switzerland, where else is Lake Constance?",p0910,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+56de49564396321400ee277a,Normans,What continent are the Canarian Islands off the coast of?,p0028,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57298ef11d04691400779530,Prime_number,What type of prime distribution does the Riemann hypothesis propose is also true for short intervals near X?,p0890,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+5730aa52069b531400832221,Imperialism,By when did most of France's Colonies gain independence?,p1051,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.625
+5730bd00069b5314008322da,Imperialism,Which country today is a remnant of the Ottoman empire?,p1064,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.333
+572663a9f1498d1400e8ddf6,Geology,The Pleistocene epoch takes place during which period?,p0500,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+57111992b654c5140001fb47,Huguenot,When was the Old Truman Brewery founded?,p0214,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5730b1022461fd1900a9cfa3,Imperialism,When was the first Sino-Japanese War?,p1055,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5726219489a1e219009ac2d0,Packet_switching,In cases of shared physical medium how are they delivered,p0452,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+57273f27dd62a815002e9a0d,Construction,What are construction managers?,p0577,1.0,2.0,5.0,4.0,2.0,5.0,4.0,2.0,0.667
+57274e0d708984140094dbe8,Construction,"What kind of contract is given when the contractor is given a performance specification and must undertake the project from design to construction, while adhering to the performance specifications?",p0582,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.812
+5737a84dc3c5551400e51f5c,Force,"Tension, compression, and drag are what kind of forces?",p1201,1.0,1.0,9.0,1.0,1.0,2.0,1.0,1.0,0.667
+572751b4708984140094dc1f,Construction,What leads to confusion and collapse?,p0587,1.0,1.0,15.0,1.0,1.0,5.0,1.0,1.0,0.75
+57377c98c3c5551400e51efb,Force,What is the intrisic angular variable called when particles act upon one another?,p1179,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.545
+57284618ff5b5019007da0aa,University_of_Chicago,When were Shimer College students allowed to transfer to the University of Chicago?,p0722,1.0,1.0,2.0,2.0,1.0,2.0,2.0,1.0,0.889
+57107c24a58dae1900cd69e9,Huguenot,William would eventually gain what throne?,p0180,11.0,inf,5.0,7.0,2.0,6.0,9.0,2.0,0.167
+57283c464b864d19001647c8,University_of_Chicago,What kind of university is the University of Chicago?,p0716,6.0,6.0,1.0,2.0,1.0,1.0,2.0,1.0,0.5
+5710e9f8a58dae1900cd6b33,Huguenot,Which army attacked and destroyed this colony?,p0199,8.0,8.0,8.0,7.0,1.0,9.0,10.0,1.0,0.6
+57283f014b864d19001647e8,University_of_Chicago,What society founded the University of Chicago?,p0718,7.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5729a3716aef05140015506b,Prime_number,What is one work by Olivier Messiaen?,p0903,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+57107a3ea58dae1900cd69e2,Huguenot,Charleston settler Elie Prioleau was from what French town?,p0179,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+57060cc352bb891400689810,Southern_California,Warner Center is located in which area?,p0114,3.0,1.0,7.0,1.0,1.0,7.0,1.0,1.0,0.6
+5737a5931c456719005744ea,Force,What is another word for centripetal force?,p1199,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,0.4
+5737a4511c456719005744e0,Force,What would change the rotational inertia of a body under Newton's First Law of Motion?,p1198,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.667
+57309ef18ab72b1400f9c601,Imperialism,When were Joseph Schumpeter and Norman Angell at their most prolific writing period?,p1045,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.7
+572756fe708984140094dc73,Construction,What are other major fatality causes?,p0594,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+573766251c45671900574474,Force,How are laboratory measurements of forces determined?,p1170,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5705f09e75f01819005e77a4,Southern_California,"Other than land laws, what else were the Californios dissatisfied with?",p0098,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.556
+572751b4708984140094dc1c,Construction,What is the exchange of a set of obligations between two or more parties?,p0587,1.0,1.0,inf,2.0,1.0,14.0,1.0,1.0,0.875
+57273cca708984140094db37,Construction,"Zoning requirements, environmental impact, budgeting, and logistics are things who should consider?",p0574,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,0.7
+57283c464b864d19001647cc,University_of_Chicago,How many students does the University of Chicago have enlisted?,p0716,7.0,5.0,2.0,3.0,2.0,10.0,8.0,2.0,0.375
+5733d13e4776f419006612c8,French_and_Indian_War,What order did British make of French?,p1116,9.0,1.0,inf,2.0,2.0,inf,1.0,2.0,0.667
+57283db6ff5b5019007d9fc0,University_of_Chicago,In what year will the Barack Obama Presidential Center be finished?,p0717,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.571
+5726446a89cfff1900a8404f,Packet_switching,How are AUSTPAC connections made,p0467,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.75
+5726414e271a42140099d7e5,Packet_switching,WHy was the Merit network formed in Michigan,p0463,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+5733ffa7d058e614000b674f,French_and_Indian_War,What troops attacked Fort William Henry in early 1757?,p1149,2.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,0.875
+572f55e8a23a5019007fc56d,Rhine,What is the Proto-Germanic adaptation of the name of the Rhine?,p0905,2.0,1.0,2.0,1.0,1.0,3.0,1.0,1.0,0.833
+572ffa79a23a5019007fcbed,Rhine,What pushed up the Pyrenees?,p0928,1.0,1.0,4.0,1.0,1.0,1.0,1.0,1.0,0.75
+57377083c3c5551400e51edf,Force,What can scales and spring balances measure between two forces by using static equilibrium?,p1175,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.833
+5728683b3acd2414000df9b2,University_of_Chicago,What is the name of the winter festival held in January that is based on fitness?,p0742,1.0,1.0,4.0,2.0,1.0,2.0,2.0,1.0,0.625
+57106644b654c5140001f8e6,Huguenot,When did the first French language bible appear?,p0175,5.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.429
+5730b7ce069b5314008322c6,Imperialism,What caused the US public to condemn the occupation of the philippines?,p1060,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.714
+572870b2ff5b5019007da223,University_of_Chicago,What British Prime minister advisor is also a university alumni member?,p0748,14.0,2.0,4.0,3.0,2.0,14.0,4.0,2.0,0.556
+572657d9dd62a815002e8233,Geology,What are the three major types of rock?,p0496,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+57377083c3c5551400e51ee0,Force,What force acts on an object suspended on a spring scale in addition to gravity?,p1175,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.778

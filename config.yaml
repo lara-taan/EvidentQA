@@ -1,0 +1,84 @@
+# All settings in one place, so that no script hides a "magic number".
+seed: 42
+
+dataset:
+  hf_id: rajpurkar/squad_v2
+  # Exact dataset version, so that results stay the same if the file is updated.
+  revision: 3ffb306f725f7d2ce8394bc1873b24868140c412
+  file: squad_v2/validation-00000-of-00001.parquet
+  dev_article_fraction: 0.35      # share of ARTICLES (not questions) used for dev
+
+embedding_model:                  # used by R2 and R3
+  hf_id: sentence-transformers/all-MiniLM-L6-v2
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  max_tokens: 256                 # longer inputs are cut off by the model
+
+reranker_model:                   # used by R4
+  hf_id: cross-encoder/ms-marco-MiniLM-L6-v2
+  revision: 233902d25c440f23af6f7d6e94d2946bac0bee0a
+
+nli_model:                        # judges whether passages support an answer
+  hf_id: cross-encoder/nli-deberta-v3-small
+  revision: fa2804872c3b4bd748f38c0185cc85775361e735
+
+generators:                       # both timed on this computer; `generation.model` picks one
+  large: {hf_id: Qwen/Qwen2.5-1.5B-Instruct, revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306, dtype: bfloat16, max_new_tokens: 64}
+  small: {hf_id: Qwen/Qwen2.5-0.5B-Instruct, revision: 7ae557604adf67be50417f59c2c2f167def9a775, dtype: float32, max_new_tokens: 64}
+
+retrieval:
+  k_values: [1, 3, 5, 10]
+  mrr_cutoff: 10
+  # Text-cleaning variants compared on dev, for BOTH baselines (same chances for each).
+  tokenization_variants:
+    case_sensitive:       {lowercase: false, stopwords: false, stem: false}
+    lowercase:            {lowercase: true,  stopwords: false, stem: false}
+    lowercase_stop:       {lowercase: true,  stopwords: true,  stem: false}
+    lowercase_stem:       {lowercase: true,  stopwords: false, stem: true}
+    lowercase_stop_stem:  {lowercase: true,  stopwords: true,  stem: true}
+  bm25_default: {k1: 1.5, b: 0.75}   # used while comparing tokenization
+  bm25_k1_grid: [0.9, 1.2, 1.5, 2.0]
+  bm25_b_grid: [0.4, 0.6, 0.75, 0.9]
+
+  # R2: ways of cutting passages before embedding them, compared on dev.
+  dense_variants:
+    truncate:    {split_over: null, overlap_sentences: 0}   # no chunking: long passages are cut off
+    chunk_256:   {split_over: 256,  overlap_sentences: 1}   # split only passages over the limit
+    chunk_128:   {split_over: 128,  overlap_sentences: 1}   # smaller pieces, for comparison
+  dense_variant: chunk_256        # the one R2-R4 use (project brief: split only over the limit)
+  dense_alternative: chunk_128    # better on dev; also run through R3 and R4 for comparison
+  # R3: settings of reciprocal rank fusion, compared on dev.
+  rrf_constant_grid: [1, 2, 5, 10, 30, 60, 100]
+  rrf_depth_grid: [20, 50, 100]
+  # R4: how many of R3's passages the cross-encoder re-reads.
+  rerank_candidates: 20
+  rerank_dev_questions: 600       # random dev sample: all of dev takes over an hour on this CPU
+  latency_questions: 50           # questions timed one at a time, per system
+
+generation:
+  model: small                    # the 1.5B model took 140 s for one answer on this CPU
+  prompt_variants: [rules, examples]
+  prompt_comparison_passages: 3   # passages shown while comparing prompts
+  passage_counts: [1, 3, 5]       # then compared with the best prompt
+  # Settings this close to the best balanced score count as tied; the one with fewest passages
+  # wins (faster). One question changes the score by at most 0.017, so 0.02 is about one question.
+  tie_margin: 0.02
+  dev_sample: {answerable: 60, unanswerable: 30}
+
+faithfulness:
+  # Passage pieces compared with each answer sentence: single sentences and pairs.
+  # See scripts/10_check_scorer.py: triples alone reject even copied sentences.
+  window_sizes: [1, 2]
+  threshold: 0.5                  # 0.053 was also tried, but accepted
+                                  # about twice as many wrong-passage answers (scripts/10)
+  dev_labels: 40                  # dev answers exported for labelling
+
+final:                            # the single run on the test set (scripts 13-18)
+  test_sample: {answerable: 150, unanswerable: 50}
+  human_labels: 60                # test answers exported for the author to label
+  errors_to_read: 40              # random S3 failures sorted into categories
+  quick_sample: {answerable: 8, unanswerable: 4}     # --quick: a rehearsal on dev
+  quick_retrieval_questions: 30
+
+bootstrap:
+  n_resamples: 5000
+  confidence: 0.95
