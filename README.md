@@ -83,7 +83,7 @@ The question asks about the "Paris School Of Business", but the passage describe
 | Machine learning | PyTorch, Hugging Face Transformers, Sentence Transformers |
 | Retrieval and evaluation | NumPy, SciPy, scikit-learn, NLTK, pandas |
 | Application | Streamlit, pypdf |
-| Quality and reporting | pytest (48 tests), Matplotlib, Jupyter |
+| Quality and reporting | pytest (51 tests), Matplotlib, Jupyter |
 
 ## Dataset and methodology
 
@@ -205,7 +205,7 @@ Run the numbered scripts from the project folder. Settings and the random seed (
 | `03`-`06` | Tune and compare retrievers on dev | `05` is slow: about 2 s per question |
 | `07`-`12` | Tune generation and check the faithfulness scorer on dev | `08` and `09`: about an hour each |
 | `13`-`17` | Freeze settings, run test, compute intervals, export samples | `14`: about 70 minutes; `15`: about 3 hours |
-| `18`-`19` | Compare with your own labels (optional), result details | Seconds |
+| `18`-`20` | Compare with your own labels (optional), result details, data for the online app | Seconds |
 
 - **The frozen test run is included.** Script `13` therefore stops on purpose, and `14` reuses the saved answers. To generate them again, delete `results/answers_test.jsonl` first.
 - **Quick check:** add `--quick` to scripts `14` to `17`, in that order, to run the pipeline on a few dev questions without touching the test results.
@@ -217,9 +217,10 @@ Run the numbered scripts from the project folder. Settings and the random seed (
 EvidentQA/
 ├── app.py              Streamlit demo
 ├── uploads.py          Reads and indexes uploaded documents
+├── online/             Small app that shows the saved test answers (no models)
 ├── config.yaml         Models, settings and random seed
 ├── src/                Retrieval, generation, faithfulness, metrics
-├── scripts/            Experiment stages 01 to 19
+├── scripts/            Experiment stages 01 to 20
 ├── tests/              Unit tests
 ├── notebooks/          Walkthrough of the saved results
 ├── results/            Metrics, raw answers and figures
@@ -235,4 +236,4 @@ EvidentQA/
 
 ## Data licence
 
-Passages and questions quoted in `results/` and the notebook come from SQuAD 2.0 (Wikipedia text), licensed under CC BY-SA 4.0.
+Passages and questions quoted in `results/`, `online/` and the notebook come from SQuAD 2.0 (Wikipedia text), licensed under CC BY-SA 4.0.
